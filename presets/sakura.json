@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "layout": "vertical-stack",
+  "fontSize": 24,
+  "underbar": {
+    "textMode": "ellipsis"
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": true
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "memberCommentColor": false,
+  "placement": {
+    "x": 1300,
+    "y": 106,
+    "width": 520,
+    "height": 800,
+    "scale": 1
+  },
+  "stack": {
+    "direction": "up"
+  },
+  "areaStyle": {
+    "background": "#fff0f6",
+    "opacity": 92,
+    "gradient": "linear",
+    "gradientColor": "#f4aacd",
+    "gradientAngle": 145,
+    "borderColor": "#fff7fa",
+    "borderWidth": 2,
+    "borderOpacity": 95,
+    "radius": 28,
+    "paddingX": 48,
+    "paddingY": 56,
+    "topLeft": "🌸",
+    "bottomRight": "🌸",
+    "decorationSize": 32,
+    "decorationOpacity": 90,
+    "decorationInset": 10
+  },
+  "cardStyle": {
+    "background": "#fff8fc",
+    "opacity": 75,
+    "borderColor": "#db7daa",
+    "borderWidth": 1,
+    "borderOpacity": 55,
+    "radius": 12,
+    "nameColor": "#76284c",
+    "messageColor": "#49223a"
+  },
+  "rain": {
+    "enabled": true,
+    "emoji": "🌸",
+    "count": 12,
+    "motion": "float"
+  }
+}

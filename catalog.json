@@ -1,0 +1,19 @@
+{
+  "catalogVersion": 1,
+  "presets": [
+    {
+      "id": "sakura",
+      "name": "桜の台紙",
+      "description": "桜色のグラデーションと四隅の飾り。右側に上積みで表示。",
+      "minVersion": "4.0.0-dev.2",
+      "path": "presets/sakura.json"
+    },
+    {
+      "id": "neon",
+      "name": "ネオンの台紙",
+      "description": "青紫の台紙をシアンで縁取り、支援カードをマゼンタの光が巡ります。",
+      "minVersion": "4.0.0-dev.4",
+      "path": "presets/neon.json"
+    }
+  ]
+}
