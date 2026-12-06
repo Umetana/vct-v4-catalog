@@ -14,6 +14,20 @@
       "description": "青紫の台紙をシアンで縁取り、支援カードをマゼンタの光が巡ります。",
       "minVersion": "4.0.0-dev.4",
       "path": "presets/neon.json"
+    },
+    {
+      "id": "underbar",
+      "name": "Underbar グラス",
+      "minVersion": "4.0.0-dev.3",
+      "description": "半透明の黒いカードが、画面下の4レーンを右から左へ流れます。",
+      "path": "presets/underbar.json"
+    },
+    {
+      "id": "stars-popup",
+      "name": "星降りポップアップ",
+      "minVersion": "4.0.0-dev.5",
+      "description": "濃紺のカードが画面の左寄りに現れ、支援・メンバーイベントのカードに星が降ります。",
+      "path": "presets/stars-popup.json"
     }
   ]
 }

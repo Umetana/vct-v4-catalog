@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "fontSize": 24,
+  "underbar": {
+    "textMode": "ellipsis",
+    "direction": "rtl",
+    "lanes": 4,
+    "bottom": 28,
+    "width": 760
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": true
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "layout": "underbar",
+  "cardStyle": {
+    "background": "#000000",
+    "opacity": 45,
+    "nameColor": "#eeeeee",
+    "messageColor": "#ffffff",
+    "borderColor": "#ffffff",
+    "borderWidth": 1,
+    "borderOpacity": 15
+  },
+  "giftColor": {
+    "enabled": true,
+    "background": 35,
+    "border": 70
+  }
+}
