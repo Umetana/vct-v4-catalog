@@ -14,6 +14,18 @@ async function showCatalog() {
       card.querySelector('.description').textContent = preset.description;
       card.querySelector('.version').textContent = '必要なV4の版 ' + preset.minVersion + ' 以降';
       card.querySelector('a').href = preset.path;
+      if (Array.isArray(preset.assets) && preset.assets.length) {
+        const assets = document.createElement('div');
+        assets.className = 'asset-downloads';
+        for (const asset of preset.assets) {
+          const link = document.createElement('a');
+          link.href = asset.path;
+          link.download = '';
+          link.textContent = asset.name + 'をダウンロード';
+          assets.append(link);
+        }
+        card.querySelector('.detail').append(assets);
+      }
       cards.append(card);
     }
     document.querySelector('#presets').replaceChildren(cards);

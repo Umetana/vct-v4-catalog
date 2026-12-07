@@ -28,6 +28,23 @@
       "minVersion": "4.0.0-dev.5",
       "description": "濃紺のカードが画面の左寄りに現れ、支援・メンバーイベントのカードに星が降ります。",
       "path": "presets/stars-popup.json"
+    },
+    {
+      "id": "moonlit-board",
+      "name": "月あかりの台紙",
+      "description": "藍色の和紙を背景に、月の画像と絵文字を組み合わせた右側の上積み。",
+      "minVersion": "4.0.0-dev.9",
+      "path": "presets/moonlit-board.json",
+      "assets": [
+        {
+          "name": "台紙画像",
+          "path": "assets/moon-board-v1.webp"
+        },
+        {
+          "name": "月の飾り画像",
+          "path": "assets/moon-corner-v1.webp"
+        }
+      ]
     }
   ]
 }

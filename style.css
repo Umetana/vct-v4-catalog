@@ -22,6 +22,9 @@ article { overflow: hidden; border: 1px solid #2c4054; border-radius: 14px; back
 [data-preset="stars-popup"] .panel i:nth-child(2) { left: 45%; top: 49%; }
 [data-preset="stars-popup"] .panel i:nth-child(3) { left: 24%; top: 65%; border-color: #ffdc86; background: #4b381f; }
 [data-preset="stars-popup"] .panel i:nth-child(3)::after { content: "✦ ★ ✧"; position: absolute; right: 6%; top: -32%; color: #ffe299; font-style: normal; text-shadow: 0 0 8px #ffd166; }
+[data-preset="moonlit-board"] .panel { left: auto; right: 9%; --edge: #c9b989; --card: #142644e0; background: #0a1428 url('assets/moon-board-v1.webp') center/cover; }
+[data-preset="moonlit-board"] .panel::before { content: ''; position: absolute; width: 18%; aspect-ratio: 1; top: 6%; left: 8%; background: url('assets/moon-corner-v1.webp') center/contain no-repeat; }
+.asset-downloads { display: flex; flex-wrap: wrap; gap: 8px 14px; margin-top: 12px; font-size: 13px; }
 .detail { padding: 20px; }
 h2 { margin: 0 0 8px; font-size: 22px; }
 .description { margin: 0 0 10px; line-height: 1.6; }

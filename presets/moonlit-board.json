@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "layout": "vertical-stack",
+  "fontSize": 24,
+  "underbar": {
+    "textMode": "ellipsis"
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": true
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "placement": {
+    "x": 1300,
+    "y": 150,
+    "width": 520,
+    "height": 780,
+    "scale": 1
+  },
+  "stack": {
+    "direction": "up",
+    "limit": 6,
+    "gap": 10
+  },
+  "areaStyle": {
+    "background": "#0a1428",
+    "opacity": 96,
+    "borderColor": "#c9b989",
+    "borderWidth": 1,
+    "borderOpacity": 78,
+    "radius": 22,
+    "paddingX": 26,
+    "paddingY": 56,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/moon-board-v1.webp",
+    "imageFit": "cover",
+    "imageOpacity": 90,
+    "topLeftImage": "https://umetana.github.io/vct-v4-catalog/assets/moon-corner-v1.webp",
+    "topLeft": "☾",
+    "bottomRight": "✦",
+    "decorationSize": 33,
+    "decorationInset": 12
+  },
+  "cardStyle": {
+    "background": "#142644",
+    "opacity": 88,
+    "nameColor": "#ffe9b7",
+    "messageColor": "#f2f6ff",
+    "borderColor": "#8097bb",
+    "borderWidth": 1,
+    "borderOpacity": 55,
+    "radius": 10
+  }
+}
