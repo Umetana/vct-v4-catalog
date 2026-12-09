@@ -95,6 +95,20 @@
       "description": "名前付きの濃紺カードが2レーンを横流し。本文を1行に揃えた実況向け。",
       "minVersion": "4.0.0-dev.5",
       "path": "presets/sports-bulletin.json"
+    },
+    {
+      "id": "ramune-stand",
+      "name": "ラムネスタンド",
+      "description": "ミント色の台紙に、ラムネ瓶のラベルを重ねたカードが並ぶ上積み。",
+      "minVersion": "4.0.0-dev.11",
+      "path": "presets/ramune-stand.json",
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "カードの背景画像",
+          "path": "assets/ramune-label-v1.webp"
+        }
+      ]
     }
   ]
 }

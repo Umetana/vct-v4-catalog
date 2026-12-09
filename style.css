@@ -50,6 +50,8 @@ article { overflow: hidden; border: 1px solid #2c4054; border-radius: 14px; back
 [data-preset="sports-bulletin"] .panel i:nth-child(3) { left: 27%; bottom: 25%; }
 .preset-heading { display: flex; align-items: baseline; flex-wrap: wrap; column-gap: 8px; }
 .ai-badge { background: #23354d; color: #d5e4ff; border: 1px solid #4a6080; border-radius: 5px; padding: 2px 6px; font-size: 12px; white-space: nowrap; }
+[data-preset="ramune-stand"] .panel { --edge: #98e1c6; --start: #124852; --end: #2a9290; --card: #fff3d8; }
+[data-preset="ramune-stand"] .panel i { background: #fff3d8 url("assets/ramune-label-v1.webp") center / 100% 100% no-repeat; border-color: #71b7a5; }
 .asset-downloads { display: flex; flex-wrap: wrap; gap: 8px 14px; margin-top: 12px; font-size: 13px; }
 .detail { padding: 20px; }
 h2 { margin: 0 0 8px; font-size: 22px; }

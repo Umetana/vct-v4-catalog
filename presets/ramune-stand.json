@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "layout": "vertical-stack",
+  "fontSize": 24,
+  "underbar": {
+    "textMode": "ellipsis"
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": true
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "placement": {
+    "x": 100,
+    "y": 120,
+    "width": 530,
+    "height": 800,
+    "scale": 1
+  },
+  "stack": {
+    "direction": "up",
+    "limit": 5,
+    "gap": 12
+  },
+  "messageDisplay": {
+    "mode": "wrap"
+  },
+  "areaStyle": {
+    "background": "#124852",
+    "opacity": 98,
+    "gradient": "linear",
+    "gradientColor": "#2a9290",
+    "gradientAngle": 145,
+    "borderColor": "#98e1c6",
+    "borderWidth": 2,
+    "borderOpacity": 86,
+    "radius": 22,
+    "paddingX": 28,
+    "paddingY": 42,
+    "topLeft": "◉",
+    "bottomRight": "✦",
+    "decorationSize": 22,
+    "decorationInset": 12,
+    "decorationOpacity": 90
+  },
+  "cardStyle": {
+    "background": "#fff3d8",
+    "opacity": 100,
+    "nameColor": "#0e514c",
+    "messageColor": "#183537",
+    "borderColor": "#71b7a5",
+    "borderWidth": 2,
+    "borderOpacity": 90,
+    "radius": 12,
+    "paddingX": 0.8,
+    "paddingY": 0.6,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/ramune-label-v1.webp",
+    "imageFit": "stretch",
+    "imageOpacity": 60
+  },
+  "categoryColors": true,
+  "categoryPalette": {
+    "support": {
+      "background": "#ffdc82",
+      "border": "#ffb15c"
+    },
+    "membership": {
+      "background": "#cef2d0",
+      "border": "#6ed4a0"
+    }
+  }
+}
