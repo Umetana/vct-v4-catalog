@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "fontSize": 24,
+  "underbar": {
+    "direction": "rtl",
+    "lanes": 2,
+    "laneMode": "sequence",
+    "laneGap": 8,
+    "speed": 175,
+    "bottom": 24,
+    "width": 560,
+    "gap": 40
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": true
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "layout": "underbar",
+  "messageDisplay": {
+    "mode": "ellipsis"
+  },
+  "cardStyle": {
+    "background": "#122950",
+    "opacity": 97,
+    "nameColor": "#ffe06b",
+    "messageColor": "#f5f9ff",
+    "borderColor": "#5b9eef",
+    "borderWidth": 2,
+    "borderOpacity": 87,
+    "radius": 4,
+    "paddingX": 0.7,
+    "paddingY": 0.4
+  },
+  "categoryColors": true,
+  "categoryPalette": {
+    "support": {
+      "background": "#513b21",
+      "border": "#ffcb55"
+    },
+    "membership": {
+      "background": "#163c43",
+      "border": "#75e0c7"
+    }
+  }
+}

@@ -11,6 +11,7 @@ async function showCatalog() {
       const card = template.content.cloneNode(true);
       card.querySelector('article').dataset.preset = preset.id;
       card.querySelector('h2').textContent = preset.name;
+      card.querySelector('.ai-badge').hidden = preset.aiAssets !== true;
       card.querySelector('.description').textContent = preset.description;
       card.querySelector('.version').textContent = '必要なV4の版 ' + preset.minVersion + ' 以降';
       card.querySelector('a').href = preset.path;

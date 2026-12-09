@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "fontSize": 24,
+  "underbar": {
+    "textMode": "ellipsis"
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": true
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "layout": "vertical-stack",
+  "placement": {
+    "x": 1310,
+    "y": 110,
+    "width": 520,
+    "height": 780,
+    "scale": 1
+  },
+  "stack": {
+    "direction": "up",
+    "limit": 6,
+    "gap": 10
+  },
+  "areaStyle": {
+    "background": "#38241e",
+    "opacity": 98,
+    "borderColor": "#c69c69",
+    "borderWidth": 1,
+    "borderOpacity": 80,
+    "radius": 16,
+    "paddingX": 24,
+    "paddingY": 38,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/amber-study-v1.webp",
+    "imageFit": "cover",
+    "imageOpacity": 90
+  },
+  "cardStyle": {
+    "background": "#fff1da",
+    "opacity": 97,
+    "nameColor": "#704323",
+    "messageColor": "#32231e",
+    "borderColor": "#bd905e",
+    "borderWidth": 1,
+    "borderOpacity": 76,
+    "radius": 7
+  },
+  "categoryColors": true,
+  "categoryPalette": {
+    "support": {
+      "background": "#ffd989",
+      "border": "#9f6425"
+    },
+    "membership": {
+      "background": "#e9e3c7",
+      "border": "#62764d"
+    }
+  }
+}

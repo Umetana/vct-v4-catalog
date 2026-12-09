@@ -44,7 +44,8 @@
           "name": "月の飾り画像",
           "path": "assets/moon-corner-v1.webp"
         }
-      ]
+      ],
+      "aiAssets": true
     },
     {
       "id": "editorial-stack",
@@ -66,6 +67,34 @@
       "minVersion": "4.0.0-dev.5",
       "description": "本文を中心にした1レーンの横流し。長文だけがカードの中でさらに横スクロールします。",
       "path": "presets/caption-belt.json"
+    },
+    {
+      "id": "amber-study",
+      "name": "アンバー書斎",
+      "description": "琥珀色の革を思わせる台紙と明るい紙色のカード。落ち着いた雑談向けの上積み。",
+      "minVersion": "4.0.0-dev.9",
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "台紙画像",
+          "path": "assets/amber-study-v1.webp"
+        }
+      ],
+      "path": "presets/amber-study.json"
+    },
+    {
+      "id": "paper-pop",
+      "name": "切り紙ポップ",
+      "description": "明るい紙色の小ぶりなカードが中央付近に散らばります。支援とメンバーイベントはアクセント色付き。",
+      "minVersion": "4.0.0-dev.5",
+      "path": "presets/paper-pop.json"
+    },
+    {
+      "id": "sports-bulletin",
+      "name": "スポーツ速報帯",
+      "description": "名前付きの濃紺カードが2レーンを横流し。本文を1行に揃えた実況向け。",
+      "minVersion": "4.0.0-dev.5",
+      "path": "presets/sports-bulletin.json"
     }
   ]
 }

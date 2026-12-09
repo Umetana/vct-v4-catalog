@@ -37,6 +37,19 @@ article { overflow: hidden; border: 1px solid #2c4054; border-radius: 14px; back
 [data-preset="caption-belt"] .panel i:nth-child(1) { left: 7%; }
 [data-preset="caption-belt"] .panel i:nth-child(2) { right: 7%; }
 [data-preset="caption-belt"] .panel i:nth-child(3) { display: none; }
+[data-preset="amber-study"] .panel { left: auto; right: 9%; --edge: #c69c69; --card: #fff1da; background: #38241e url('assets/amber-study-v1.webp') center/cover; }
+[data-preset="paper-pop"] .panel,[data-preset="sports-bulletin"] .panel { inset: 0; width: auto; padding: 0; border: 0; background: none; }
+[data-preset="paper-pop"] .panel i,[data-preset="sports-bulletin"] .panel i { position: absolute; }
+[data-preset="paper-pop"] .panel i { height: 14%; width: 29%; border: 2px solid #4b87ad; background: #fff6cf; }
+[data-preset="paper-pop"] .panel i:nth-child(1) { left: 19%; top: 27%; transform: rotate(-6deg); }
+[data-preset="paper-pop"] .panel i:nth-child(2) { left: 54%; top: 43%; border-color: #b34871; background: #ffd5e0; transform: rotate(5deg); }
+[data-preset="paper-pop"] .panel i:nth-child(3) { left: 28%; top: 63%; border-color: #357c55; background: #d5f4db; }
+[data-preset="sports-bulletin"] .panel i { width: 39%; height: 12%; border: 1px solid #5b9eef; background: #122950; }
+[data-preset="sports-bulletin"] .panel i:nth-child(1) { left: 6%; bottom: 9%; }
+[data-preset="sports-bulletin"] .panel i:nth-child(2) { right: 7%; bottom: 9%; }
+[data-preset="sports-bulletin"] .panel i:nth-child(3) { left: 27%; bottom: 25%; }
+.preset-heading { display: flex; align-items: baseline; flex-wrap: wrap; column-gap: 8px; }
+.ai-badge { background: #23354d; color: #d5e4ff; border: 1px solid #4a6080; border-radius: 5px; padding: 2px 6px; font-size: 12px; white-space: nowrap; }
 .asset-downloads { display: flex; flex-wrap: wrap; gap: 8px 14px; margin-top: 12px; font-size: 13px; }
 .detail { padding: 20px; }
 h2 { margin: 0 0 8px; font-size: 22px; }
