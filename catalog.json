@@ -45,6 +45,27 @@
           "path": "assets/moon-corner-v1.webp"
         }
       ]
+    },
+    {
+      "id": "editorial-stack",
+      "name": "白紙のコメント欄",
+      "minVersion": "4.0.0-dev.5",
+      "description": "白い台紙に濃い文字。対談や解説向けに、左側へ下積みで読みやすく並べます。",
+      "path": "presets/editorial-stack.json"
+    },
+    {
+      "id": "soft-heart-popup",
+      "name": "夕色ハートポップアップ",
+      "minVersion": "4.0.0-dev.5",
+      "description": "夕焼け色のカードが画面中央付近に現れ、支援カードでは小さなハートが浮かびます。",
+      "path": "presets/soft-heart-popup.json"
+    },
+    {
+      "id": "caption-belt",
+      "name": "字幕ベルト",
+      "minVersion": "4.0.0-dev.5",
+      "description": "本文を中心にした1レーンの横流し。長文だけがカードの中でさらに横スクロールします。",
+      "path": "presets/caption-belt.json"
     }
   ]
 }

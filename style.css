@@ -24,6 +24,19 @@ article { overflow: hidden; border: 1px solid #2c4054; border-radius: 14px; back
 [data-preset="stars-popup"] .panel i:nth-child(3)::after { content: "✦ ★ ✧"; position: absolute; right: 6%; top: -32%; color: #ffe299; font-style: normal; text-shadow: 0 0 8px #ffd166; }
 [data-preset="moonlit-board"] .panel { left: auto; right: 9%; --edge: #c9b989; --card: #142644e0; background: #0a1428 url('assets/moon-board-v1.webp') center/cover; }
 [data-preset="moonlit-board"] .panel::before { content: ''; position: absolute; width: 18%; aspect-ratio: 1; top: 6%; left: 8%; background: url('assets/moon-corner-v1.webp') center/contain no-repeat; }
+[data-preset="editorial-stack"] .panel { align-content: start; --edge: #92aaa9; --start: #e6eeec; --end: #e6eeec; --card: #f8fcfb; }
+[data-preset="editorial-stack"] .panel i:last-child { background: #fff2ce; border-color: #b47928; }
+[data-preset="soft-heart-popup"] .panel,[data-preset="caption-belt"] .panel { inset: 0; width: auto; padding: 0; border: 0; background: none; }
+[data-preset="soft-heart-popup"] .panel i,[data-preset="caption-belt"] .panel i { position: absolute; margin: 0; }
+[data-preset="soft-heart-popup"] .panel i { height: 14%; width: 30%; border: 1px solid #d8a19f; border-radius: 9px; background: linear-gradient(118deg,#342039,#693142); }
+[data-preset="soft-heart-popup"] .panel i:nth-child(1) { left: 24%; top: 28%; }
+[data-preset="soft-heart-popup"] .panel i:nth-child(2) { left: 50%; top: 45%; }
+[data-preset="soft-heart-popup"] .panel i:nth-child(3) { left: 29%; top: 63%; }
+[data-preset="soft-heart-popup"] .panel i:nth-child(3)::after { content: "♥ ♥"; position: absolute; inset: -45% 7% auto auto; color: #ffb6c7; font-style: normal; }
+[data-preset="caption-belt"] .panel i { bottom: 9%; width: 40%; height: 10%; border: 1px solid #9bd9cb; background: #111a20; }
+[data-preset="caption-belt"] .panel i:nth-child(1) { left: 7%; }
+[data-preset="caption-belt"] .panel i:nth-child(2) { right: 7%; }
+[data-preset="caption-belt"] .panel i:nth-child(3) { display: none; }
 .asset-downloads { display: flex; flex-wrap: wrap; gap: 8px 14px; margin-top: 12px; font-size: 13px; }
 .detail { padding: 20px; }
 h2 { margin: 0 0 8px; font-size: 22px; }
