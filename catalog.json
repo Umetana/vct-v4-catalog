@@ -7,7 +7,8 @@
       "name": "桜の台紙",
       "description": "桜色のグラデーションと四隅の飾り。右側に上積みで表示。",
       "minVersion": "4.0.0-dev.2",
-      "path": "presets/sakura.json"
+      "path": "presets/sakura.json",
+      "thumbnail": "thumbnails/sakura.webp"
     },
     {
       "id": "neon",
@@ -15,7 +16,8 @@
       "name": "ネオンの台紙",
       "description": "青紫の台紙をシアンで縁取り、支援カードをマゼンタの光が巡ります。",
       "minVersion": "4.0.0-dev.4",
-      "path": "presets/neon.json"
+      "path": "presets/neon.json",
+      "thumbnail": "thumbnails/neon.webp"
     },
     {
       "id": "underbar",
@@ -23,7 +25,8 @@
       "name": "Underbar グラス",
       "minVersion": "4.0.0-dev.3",
       "description": "半透明の黒いカードが、画面下の4レーンを右から左へ流れます。",
-      "path": "presets/underbar.json"
+      "path": "presets/underbar.json",
+      "thumbnail": "thumbnails/underbar.webp"
     },
     {
       "id": "stars-popup",
@@ -31,7 +34,8 @@
       "name": "星降りポップアップ",
       "minVersion": "4.0.0-dev.5",
       "description": "濃紺のカードが画面の左寄りに現れ、支援・メンバーイベントのカードに星が降ります。",
-      "path": "presets/stars-popup.json"
+      "path": "presets/stars-popup.json",
+      "thumbnail": "thumbnails/stars-popup.webp"
     },
     {
       "id": "moonlit-board",
@@ -50,7 +54,8 @@
           "path": "assets/moon-corner-v1.webp"
         }
       ],
-      "aiAssets": true
+      "aiAssets": true,
+      "thumbnail": "thumbnails/moonlit-board.webp"
     },
     {
       "id": "editorial-stack",
@@ -58,7 +63,8 @@
       "name": "白紙のコメント欄",
       "minVersion": "4.0.0-dev.5",
       "description": "白い台紙に濃い文字。対談や解説向けに、左側へ下積みで読みやすく並べます。",
-      "path": "presets/editorial-stack.json"
+      "path": "presets/editorial-stack.json",
+      "thumbnail": "thumbnails/editorial-stack.webp"
     },
     {
       "id": "soft-heart-popup",
@@ -66,7 +72,8 @@
       "name": "夕色ハートポップアップ",
       "minVersion": "4.0.0-dev.5",
       "description": "夕焼け色のカードが画面中央付近に現れ、支援カードでは小さなハートが浮かびます。",
-      "path": "presets/soft-heart-popup.json"
+      "path": "presets/soft-heart-popup.json",
+      "thumbnail": "thumbnails/soft-heart-popup.webp"
     },
     {
       "id": "caption-belt",
@@ -74,7 +81,8 @@
       "name": "字幕ベルト",
       "minVersion": "4.0.0-dev.5",
       "description": "本文を中心にした1レーンの横流し。長文だけがカードの中でさらに横スクロールします。",
-      "path": "presets/caption-belt.json"
+      "path": "presets/caption-belt.json",
+      "thumbnail": "thumbnails/caption-belt.webp"
     },
     {
       "id": "amber-study",
@@ -89,7 +97,8 @@
           "path": "assets/amber-study-v1.webp"
         }
       ],
-      "path": "presets/amber-study.json"
+      "path": "presets/amber-study.json",
+      "thumbnail": "thumbnails/amber-study.webp"
     },
     {
       "id": "paper-pop",
@@ -97,7 +106,8 @@
       "name": "切り紙ポップ",
       "description": "明るい紙色の小ぶりなカードが中央付近に散らばります。支援とメンバーイベントはアクセント色付き。",
       "minVersion": "4.0.0-dev.5",
-      "path": "presets/paper-pop.json"
+      "path": "presets/paper-pop.json",
+      "thumbnail": "thumbnails/paper-pop.webp"
     },
     {
       "id": "sports-bulletin",
@@ -105,7 +115,8 @@
       "name": "スポーツ速報帯",
       "description": "名前付きの濃紺カードが2レーンを横流し。本文を1行に揃えた実況向け。",
       "minVersion": "4.0.0-dev.5",
-      "path": "presets/sports-bulletin.json"
+      "path": "presets/sports-bulletin.json",
+      "thumbnail": "thumbnails/sports-bulletin.webp"
     },
     {
       "id": "ramune-stand",
@@ -120,7 +131,8 @@
           "name": "カードの背景画像",
           "path": "assets/ramune-label-v1.webp"
         }
-      ]
+      ],
+      "thumbnail": "thumbnails/ramune-stand.webp"
     }
   ]
 }

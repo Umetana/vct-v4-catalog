@@ -10,6 +10,14 @@ async function showCatalog() {
     for (const preset of presets) {
       const card = template.content.cloneNode(true);
       card.querySelector('article').dataset.preset = preset.id;
+      if (typeof preset.thumbnail === 'string' && /^thumbnails\/[a-z0-9-]+\.webp$/.test(preset.thumbnail)) {
+        const image = document.createElement('img');
+        image.alt = '';
+        image.loading = 'lazy';
+        image.onload = () => { image.classList.add('is-loaded'); };
+        image.src = preset.thumbnail;
+        card.querySelector('.preview').append(image);
+      }
       card.querySelector('h2').textContent = preset.name;
       card.querySelector('.ai-badge').hidden = preset.aiAssets !== true;
       card.querySelector('.description').textContent = preset.description;
