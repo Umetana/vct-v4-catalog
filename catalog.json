@@ -133,6 +133,33 @@
         }
       ],
       "thumbnail": "thumbnails/ramune-stand.webp"
+    },
+    {
+      "id": "vermilion-letter",
+      "layout": "vertical-stack",
+      "name": "朱印の便り",
+      "description": "生成りの台紙に朱の飾りと明朝の文字。和風の雑談や朗読向けに、右側へ下積みで並べます。",
+      "minVersion": "4.0.0-dev.14",
+      "path": "presets/vermilion-letter.json",
+      "thumbnail": "thumbnails/vermilion-letter.webp"
+    },
+    {
+      "id": "terminal-signal",
+      "layout": "popup",
+      "name": "端末の受信ログ",
+      "description": "黒緑のカードに等幅の文字。画面中央付近に受信ログ風のコメントが現れます。",
+      "minVersion": "4.0.0-dev.14",
+      "path": "presets/terminal-signal.json",
+      "thumbnail": "thumbnails/terminal-signal.webp"
+    },
+    {
+      "id": "lime-captions",
+      "layout": "underbar",
+      "name": "ライムの字幕ライン",
+      "description": "ライム色の枠にゴシックの本文。画面下の1レーンを左から右に流れ、長文はカード内でも横スクロールします。",
+      "minVersion": "4.0.0-dev.14",
+      "path": "presets/lime-captions.json",
+      "thumbnail": "thumbnails/lime-captions.webp"
     }
   ]
 }
