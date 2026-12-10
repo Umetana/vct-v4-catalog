@@ -5,7 +5,8 @@ async function showCatalog() {
     const response = await fetch('./catalog.json');
     if (!response.ok) throw Error();
     const { presets } = await response.json();
-    const cards = document.createDocumentFragment();
+    const regular = document.createDocumentFragment();
+    const events = document.createDocumentFragment();
     const template = document.querySelector('#preset');
     for (const preset of presets) {
       const card = template.content.cloneNode(true);
@@ -18,11 +19,25 @@ async function showCatalog() {
         image.src = preset.thumbnail;
         card.querySelector('.preview').append(image);
       }
-      card.querySelector('h2').textContent = preset.name;
+      card.querySelector('h3').textContent = preset.name;
       card.querySelector('.ai-badge').hidden = preset.aiAssets !== true;
+      const eventLabel = card.querySelector('.event-label');
+      const isEvent = typeof preset.event === 'string' && preset.event.trim();
+      if (isEvent) {
+        eventLabel.textContent = preset.event;
+        eventLabel.hidden = false;
+      }
       card.querySelector('.description').textContent = preset.description;
       card.querySelector('.version').textContent = '必要なV4の版 ' + preset.minVersion + ' 以降';
-      card.querySelector('a').href = preset.path;
+      card.querySelector('a[download]').href = preset.path;
+      if (typeof preset.source?.name === 'string' && typeof preset.source.url === 'string' &&
+          /^https:\/\//i.test(preset.source.url)) {
+        const source = card.querySelector('.source');
+        const link = source.querySelector('a');
+        link.href = preset.source.url;
+        link.textContent = preset.source.name;
+        source.hidden = false;
+      }
       if (Array.isArray(preset.assets) && preset.assets.length) {
         const assets = document.createElement('div');
         assets.className = 'asset-downloads';
@@ -35,9 +50,13 @@ async function showCatalog() {
         }
         card.querySelector('.detail').append(assets);
       }
-      cards.append(card);
+      (isEvent ? events : regular).append(card);
     }
-    document.querySelector('#presets').replaceChildren(cards);
+    for (const [id, cards] of [['presets', regular], ['events', events]]) {
+      const grid = document.getElementById(id);
+      grid.parentElement.hidden = !cards.childElementCount;
+      grid.replaceChildren(cards);
+    }
     status.hidden = true;
   } catch {
     status.textContent = 'カタログを読み込めませんでした。ページを再読み込みしてください。';

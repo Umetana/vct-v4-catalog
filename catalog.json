@@ -160,6 +160,37 @@
       "minVersion": "4.0.0-dev.14",
       "path": "presets/lime-captions.json",
       "thumbnail": "thumbnails/lime-captions.webp"
+    },
+    {
+      "id": "christmas-holly",
+      "event": "クリスマス",
+      "layout": "vertical-stack",
+      "name": "聖夜のヒイラギ枠",
+      "description": "ヒイラギと赤いリボンを飾った深緑の台紙。明朝のカードが右側に上積みされ、支援時に金の星が浮かびます。",
+      "minVersion": "4.0.0-dev.14",
+      "path": "presets/christmas-holly.json",
+      "thumbnail": "thumbnails/christmas-holly.webp",
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "ヒイラギの角飾り",
+          "path": "assets/christmas-holly-corner-v1.webp"
+        }
+      ],
+      "source": {
+        "name": "角飾りの出典 · VCT Christmas Stage FX（MIT）",
+        "url": "https://github.com/Umetana/vcreatortools-one/blob/main/VCT_Christmas_StageFX_V3/assets/README.md"
+      }
+    },
+    {
+      "id": "christmas-holly-emoji",
+      "event": "クリスマス",
+      "layout": "vertical-stack",
+      "name": "聖夜のヒイラギ枠（絵文字）",
+      "description": "深緑の台紙に🎄と🎀を飾る絵文字版。右側へ上積みされ、支援時に金の星が浮かびます。",
+      "minVersion": "4.0.0-dev.14",
+      "path": "presets/christmas-holly-emoji.json",
+      "thumbnail": "thumbnails/christmas-holly-emoji.webp"
     }
   ]
 }

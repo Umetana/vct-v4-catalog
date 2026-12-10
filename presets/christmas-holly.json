@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "layout": "vertical-stack",
+  "fontSize": 27,
+  "font": {
+    "kind": "serif"
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": true
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "placement": {
+    "x": 1240,
+    "y": 130,
+    "width": 570,
+    "height": 795,
+    "scale": 1
+  },
+  "stack": {
+    "direction": "up",
+    "limit": 5,
+    "gap": 12
+  },
+  "messageDisplay": {
+    "mode": "wrap"
+  },
+  "cardStyle": {
+    "background": "#fff5df",
+    "opacity": 98,
+    "nameColor": "#783028",
+    "messageColor": "#262d23",
+    "borderColor": "#c6a06c",
+    "borderWidth": 1,
+    "borderOpacity": 92,
+    "radius": 10,
+    "paddingX": 0.8,
+    "paddingY": 0.55
+  },
+  "categoryColors": true,
+  "categoryPalette": {
+    "support": {
+      "background": "#ffe5a9",
+      "border": "#b96d2e"
+    },
+    "membership": {
+      "background": "#f5dfe0",
+      "border": "#a6484a"
+    }
+  },
+  "rain": {
+    "enabled": true,
+    "emoji": "⭐",
+    "count": 10,
+    "motion": "float",
+    "origin": "screen",
+    "size": 32,
+    "speed": 80
+  },
+  "areaStyle": {
+    "background": "#0d2d26",
+    "opacity": 99,
+    "gradient": "linear",
+    "gradientColor": "#1d5540",
+    "gradientAngle": 145,
+    "borderColor": "#e9c87e",
+    "borderWidth": 2,
+    "borderOpacity": 94,
+    "radius": 19,
+    "paddingX": 34,
+    "paddingY": 84,
+    "decorationOpacity": 100,
+    "decorationInset": 14,
+    "topLeftImage": "https://umetana.github.io/vct-v4-catalog/assets/christmas-holly-corner-v1.webp",
+    "topLeft": "🎀",
+    "decorationSize": 92
+  }
+}

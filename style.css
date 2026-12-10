@@ -4,7 +4,8 @@ body { width: min(1060px, calc(100% - 32px)); margin: 0 auto 52px; }
 header { padding: clamp(30px, 7vw, 78px) 0 20px; border-bottom: 1px solid #253444; margin-bottom: 24px; }
 h1 { margin: 0; font-size: clamp(26px, 4.5vw, 45px); letter-spacing: -.035em; }
 header p, .description, .version, #status { color: #b5c6d9; }
-#presets { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr)); gap: 20px; }
+.preset-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 310px), 1fr)); gap: 20px; }
+main > section + section { margin-top: 28px; }
 article { overflow: hidden; border: 1px solid #2c4054; border-radius: 14px; background: #131e2c; }
 .preview { aspect-ratio: 16/9; position: relative; background: linear-gradient(145deg,#25354d,#101622); }
 .preview > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; }
@@ -57,6 +58,8 @@ article { overflow: hidden; border: 1px solid #2c4054; border-radius: 14px; back
 .asset-downloads { display: flex; flex-wrap: wrap; gap: 8px 14px; margin-top: 12px; font-size: 13px; }
 .detail { padding: 20px; }
 h2 { margin: 0 0 8px; font-size: 22px; }
+.preset-heading h3 { margin: 0 0 8px; font-size: 22px; }
+.event-label, .source { margin: 8px 0; font-size: 13px; color: #b5c6d9; }
 .description { margin: 0 0 10px; line-height: 1.6; }
 .version { font-size: 13px; margin: 0 0 16px; }
 a { color: #8ce8ed; text-underline-offset: 4px; }
