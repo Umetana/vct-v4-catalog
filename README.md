@@ -2,7 +2,7 @@
 
 VCT Comment Builder向けの公開プリセット一覧です。
 
-- `catalog.json` は公開ページとビルダーで共用します。項目ごとにID・名前・説明・V4の最低対応版・設定JSONの相対パスを定義します。
+- `catalog.json` は公開ページとビルダーで共用します。項目ごとにID・名前・説明・V4の最低対応版・設定JSONの相対パスを定義します。ビルダーとOBSでの絞り込みに使う `layout` には、設定JSONと同じ値（`vertical-stack`、`popup`、`underbar`）を指定します。
 - `presets/` の各JSONはビルダーやOBS用V4の「設定JSON」に適用できます。
 - 画像付きの「月あかりの台紙」では、設定JSONと素材画像を個別にダウンロードできます。
 - 配信表示に生成画像を使用する作例は、一覧JSONの `aiAssets` を `true` にします。カタログに「AI画像素材」が表示されます。

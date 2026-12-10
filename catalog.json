@@ -3,6 +3,7 @@
   "presets": [
     {
       "id": "sakura",
+      "layout": "vertical-stack",
       "name": "桜の台紙",
       "description": "桜色のグラデーションと四隅の飾り。右側に上積みで表示。",
       "minVersion": "4.0.0-dev.2",
@@ -10,6 +11,7 @@
     },
     {
       "id": "neon",
+      "layout": "vertical-stack",
       "name": "ネオンの台紙",
       "description": "青紫の台紙をシアンで縁取り、支援カードをマゼンタの光が巡ります。",
       "minVersion": "4.0.0-dev.4",
@@ -17,6 +19,7 @@
     },
     {
       "id": "underbar",
+      "layout": "underbar",
       "name": "Underbar グラス",
       "minVersion": "4.0.0-dev.3",
       "description": "半透明の黒いカードが、画面下の4レーンを右から左へ流れます。",
@@ -24,6 +27,7 @@
     },
     {
       "id": "stars-popup",
+      "layout": "popup",
       "name": "星降りポップアップ",
       "minVersion": "4.0.0-dev.5",
       "description": "濃紺のカードが画面の左寄りに現れ、支援・メンバーイベントのカードに星が降ります。",
@@ -31,6 +35,7 @@
     },
     {
       "id": "moonlit-board",
+      "layout": "vertical-stack",
       "name": "月あかりの台紙",
       "description": "藍色の和紙を背景に、月の画像と絵文字を組み合わせた右側の上積み。",
       "minVersion": "4.0.0-dev.9",
@@ -49,6 +54,7 @@
     },
     {
       "id": "editorial-stack",
+      "layout": "vertical-stack",
       "name": "白紙のコメント欄",
       "minVersion": "4.0.0-dev.5",
       "description": "白い台紙に濃い文字。対談や解説向けに、左側へ下積みで読みやすく並べます。",
@@ -56,6 +62,7 @@
     },
     {
       "id": "soft-heart-popup",
+      "layout": "popup",
       "name": "夕色ハートポップアップ",
       "minVersion": "4.0.0-dev.5",
       "description": "夕焼け色のカードが画面中央付近に現れ、支援カードでは小さなハートが浮かびます。",
@@ -63,6 +70,7 @@
     },
     {
       "id": "caption-belt",
+      "layout": "underbar",
       "name": "字幕ベルト",
       "minVersion": "4.0.0-dev.5",
       "description": "本文を中心にした1レーンの横流し。長文だけがカードの中でさらに横スクロールします。",
@@ -70,6 +78,7 @@
     },
     {
       "id": "amber-study",
+      "layout": "vertical-stack",
       "name": "アンバー書斎",
       "description": "琥珀色の革を思わせる台紙と明るい紙色のカード。落ち着いた雑談向けの上積み。",
       "minVersion": "4.0.0-dev.9",
@@ -84,6 +93,7 @@
     },
     {
       "id": "paper-pop",
+      "layout": "popup",
       "name": "切り紙ポップ",
       "description": "明るい紙色の小ぶりなカードが中央付近に散らばります。支援とメンバーイベントはアクセント色付き。",
       "minVersion": "4.0.0-dev.5",
@@ -91,6 +101,7 @@
     },
     {
       "id": "sports-bulletin",
+      "layout": "underbar",
       "name": "スポーツ速報帯",
       "description": "名前付きの濃紺カードが2レーンを横流し。本文を1行に揃えた実況向け。",
       "minVersion": "4.0.0-dev.5",
@@ -98,6 +109,7 @@
     },
     {
       "id": "ramune-stand",
+      "layout": "vertical-stack",
       "name": "ラムネスタンド",
       "description": "ミント色の台紙に、ラムネ瓶のラベルを重ねたカードが並ぶ上積み。",
       "minVersion": "4.0.0-dev.11",
