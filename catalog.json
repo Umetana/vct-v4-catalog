@@ -162,6 +162,33 @@
       "thumbnail": "thumbnails/lime-captions.webp"
     },
     {
+      "id": "cinema-subtitles",
+      "layout": "underbar",
+      "name": "映画字幕",
+      "description": "黒地に白い本文だけを表示。画面下の1レーンをゆっくり横切る字幕です。",
+      "minVersion": "4.0.0-dev.14",
+      "path": "presets/cinema-subtitles.json",
+      "thumbnail": "thumbnails/cinema-subtitles.webp"
+    },
+    {
+      "id": "radio-letters",
+      "layout": "popup",
+      "name": "ラジオのお便り",
+      "description": "封筒をイメージした紙色のカードが、右側の決まった範囲に現れます。",
+      "minVersion": "4.0.0-dev.14",
+      "path": "presets/radio-letters.json",
+      "thumbnail": "thumbnails/radio-letters.webp"
+    },
+    {
+      "id": "night-cafe-chalkboard",
+      "layout": "vertical-stack",
+      "name": "夜カフェの黒板",
+      "description": "木枠の黒板にチョーク色のコメント。左側に上積みする落ち着いた雑談向けのデザインです。",
+      "minVersion": "4.0.0-dev.14",
+      "path": "presets/night-cafe-chalkboard.json",
+      "thumbnail": "thumbnails/night-cafe-chalkboard.webp"
+    },
+    {
       "id": "christmas-holly",
       "event": "クリスマス",
       "layout": "vertical-stack",

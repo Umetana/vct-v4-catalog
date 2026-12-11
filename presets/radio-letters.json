@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "layout": "popup",
+  "fontSize": 28,
+  "font": {
+    "kind": "serif"
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": false
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "placement": {
+    "x": 1000,
+    "y": 122,
+    "width": 800,
+    "height": 820,
+    "scale": 1
+  },
+  "popup": {
+    "position": "anchor",
+    "x": 50,
+    "y": 48,
+    "spreadX": 22,
+    "spreadY": 30,
+    "width": 484,
+    "scale": 100,
+    "seconds": 9,
+    "limit": 5
+  },
+  "messageDisplay": {
+    "mode": "wrap"
+  },
+  "areaStyle": {
+    "topRight": "✉️",
+    "decorationSize": 51,
+    "decorationInset": 20,
+    "decorationOpacity": 88
+  },
+  "cardStyle": {
+    "background": "#fffae9",
+    "opacity": 99,
+    "gradient": "linear",
+    "gradientColor": "#e9d4aa",
+    "gradientAngle": 150,
+    "nameColor": "#8c3b33",
+    "messageColor": "#302521",
+    "borderColor": "#a9634e",
+    "borderWidth": 2,
+    "borderOpacity": 96,
+    "radius": 6,
+    "paddingX": 0.85,
+    "paddingY": 0.55
+  },
+  "categoryColors": true,
+  "categoryPalette": {
+    "support": {
+      "background": "#f5ccb9",
+      "border": "#a14b41"
+    },
+    "membership": {
+      "background": "#e8e1c4",
+      "border": "#676d52"
+    }
+  }
+}
