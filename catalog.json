@@ -296,6 +296,62 @@
       ]
     },
     {
+      "id": "airport-departures",
+      "layout": "underbar",
+      "name": "空港の案内板",
+      "description": "黒地に琥珀色の等幅文字。空港の電光掲示板をイメージした1レーンの横流しです。",
+      "minVersion": "4.0.0-dev.14",
+      "path": "presets/airport-departures.json",
+      "thumbnail": "thumbnails/airport-departures.webp"
+    },
+    {
+      "id": "parcel-conveyor",
+      "layout": "underbar",
+      "name": "荷物の搬送ベルト",
+      "description": "段ボール色のラベルが左から右へ移動。右端のバーコードで荷物の搬送ベルトを表現します。",
+      "minVersion": "4.0.0-dev.14",
+      "path": "presets/parcel-conveyor.json",
+      "thumbnail": "thumbnails/parcel-conveyor.webp",
+      "assets": [
+        {
+          "name": "荷札の背景",
+          "path": "assets/parcel-label-v1.webp"
+        }
+      ]
+    },
+    {
+      "id": "sushi-conveyor",
+      "layout": "underbar",
+      "name": "回転寿司レーン",
+      "description": "コメントが藍・朱・翡翠色の皿に載って流れます。皿はコメントごとにランダムに決まり、表示中は同じ色です。",
+      "minVersion": "4.0.0-dev.17",
+      "path": "presets/sushi-conveyor.json",
+      "thumbnail": "thumbnails/sushi-conveyor.webp",
+      "assets": [
+        {
+          "name": "藍色の皿",
+          "path": "assets/sushi-plate-indigo-v1.webp"
+        },
+        {
+          "name": "朱色の皿",
+          "path": "assets/sushi-plate-vermilion-v1.webp"
+        },
+        {
+          "name": "翡翠色の皿",
+          "path": "assets/sushi-plate-jade-v1.webp"
+        }
+      ]
+    },
+    {
+      "id": "news-headlines",
+      "layout": "underbar",
+      "name": "ニュースの見出し帯",
+      "description": "赤い枠に白い本文、名前は淡い赤で表示。長文もカード内で横に流れる2レーンの見出し帯です。",
+      "minVersion": "4.0.0-dev.14",
+      "path": "presets/news-headlines.json",
+      "thumbnail": "thumbnails/news-headlines.webp"
+    },
+    {
       "id": "christmas-holly",
       "event": "クリスマス",
       "layout": "vertical-stack",

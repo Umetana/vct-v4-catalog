@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "layout": "underbar",
+  "fontSize": 27,
+  "font": {
+    "kind": "mono"
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": false
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "underbar": {
+    "direction": "ltr",
+    "lanes": 1,
+    "bottom": 58,
+    "width": 755,
+    "speed": 142,
+    "gap": 64
+  },
+  "messageDisplay": {
+    "mode": "ellipsis"
+  },
+  "cardStyle": {
+    "background": "#e0ba87",
+    "opacity": 100,
+    "nameColor": "#714522",
+    "messageColor": "#302218",
+    "borderColor": "#906138",
+    "borderWidth": 2,
+    "borderOpacity": 100,
+    "radius": 3,
+    "paddingX": 1.05,
+    "paddingY": 0.55,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/parcel-label-v1.webp",
+    "imageFit": "stretch",
+    "imageOpacity": 48
+  }
+}

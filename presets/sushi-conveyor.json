@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "layout": "underbar",
+  "fontSize": 28,
+  "font": {
+    "kind": "sans"
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": false
+    },
+    {
+      "id": "name",
+      "enabled": false
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "underbar": {
+    "direction": "rtl",
+    "lanes": 1,
+    "bottom": 55,
+    "width": 630,
+    "speed": 134,
+    "gap": 42
+  },
+  "messageDisplay": {
+    "mode": "ellipsis"
+  },
+  "cardStyle": {
+    "background": "#f1f3e7",
+    "opacity": 100,
+    "messageColor": "#24312c",
+    "borderWidth": 0,
+    "radius": 36,
+    "paddingX": 1.8,
+    "paddingY": 0.65,
+    "imageFit": "stretch",
+    "images": [
+      "https://umetana.github.io/vct-v4-catalog/assets/sushi-plate-indigo-v1.webp",
+      "https://umetana.github.io/vct-v4-catalog/assets/sushi-plate-vermilion-v1.webp",
+      "https://umetana.github.io/vct-v4-catalog/assets/sushi-plate-jade-v1.webp"
+    ]
+  }
+}
