@@ -221,6 +221,33 @@
       ]
     },
     {
+      "id": "cafe-order-slip",
+      "layout": "vertical-stack",
+      "name": "喫茶店の注文票",
+      "description": "生成りの伝票に等幅の文字。左側へ下積みし、お便りや料理配信のコメントを注文票のように並べます。",
+      "minVersion": "4.0.0-dev.16",
+      "path": "presets/cafe-order-slip.json",
+      "thumbnail": "thumbnails/cafe-order-slip.webp"
+    },
+    {
+      "id": "deep-sea-log",
+      "layout": "vertical-stack",
+      "name": "深海観測ノート",
+      "description": "海底へ沈む青緑の台紙と泡の飾り。観測ログ風のカードが右側へ上積みされます。",
+      "minVersion": "4.0.0-dev.16",
+      "path": "presets/deep-sea-log.json",
+      "thumbnail": "thumbnails/deep-sea-log.webp"
+    },
+    {
+      "id": "large-readable-stack",
+      "layout": "vertical-stack",
+      "name": "大きめコメント欄",
+      "description": "高コントラストで本文を大きく表示。右側へ下積みし、全体が収まるカードだけを並べます。",
+      "minVersion": "4.0.0-dev.16",
+      "path": "presets/large-readable-stack.json",
+      "thumbnail": "thumbnails/large-readable-stack.webp"
+    },
+    {
       "id": "christmas-holly",
       "event": "クリスマス",
       "layout": "vertical-stack",
