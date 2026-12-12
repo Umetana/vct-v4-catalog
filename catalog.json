@@ -248,6 +248,15 @@
       "thumbnail": "thumbnails/large-readable-stack.webp"
     },
     {
+      "id": "sticky-note-meeting",
+      "layout": "popup",
+      "name": "ふせん会議",
+      "description": "画面中央付近に淡い色の付箋が少し傾いて現れます。企画のアイデアやひとことを並べたいときに。",
+      "minVersion": "4.0.0-dev.18",
+      "path": "presets/sticky-note-meeting.json",
+      "thumbnail": "thumbnails/sticky-note-meeting.webp"
+    },
+    {
       "id": "christmas-holly",
       "event": "クリスマス",
       "layout": "vertical-stack",
