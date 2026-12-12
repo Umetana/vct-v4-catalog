@@ -7,6 +7,14 @@
 <header><h1>VCT V4 プリセットカタログ</h1><p>わんコメ・OBS向けのコメント表示デザイン</p></header>
 <main>
   <p id="status" role="status">プリセットを読み込み中</p>
+  <div class="catalog-filters" role="group" aria-label="プリセットを絞り込む" hidden>
+    <button type="button" data-filter="all" aria-pressed="true">すべて</button>
+    <button type="button" data-filter="event" aria-pressed="false">イベント</button>
+    <button type="button" data-filter="vertical-stack" aria-pressed="false">縦積み</button>
+    <button type="button" data-filter="popup" aria-pressed="false">ポップアップ</button>
+    <button type="button" data-filter="underbar" aria-pressed="false">Underbar</button>
+  </div>
+  <p id="filter-empty" role="status" hidden>該当するプリセットはありません。</p>
   <section aria-labelledby="event-title" hidden><h2 id="event-title">イベント向け</h2><div id="events" class="preset-grid"></div></section>
   <section aria-labelledby="regular-title" hidden><h2 id="regular-title">通常向け</h2><div id="presets" class="preset-grid"></div></section>
 </main>

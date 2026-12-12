@@ -10,7 +10,9 @@ async function showCatalog() {
     const template = document.querySelector('#preset');
     for (const preset of presets) {
       const card = template.content.cloneNode(true);
-      card.querySelector('article').dataset.preset = preset.id;
+      const article = card.querySelector('article');
+      article.dataset.preset = preset.id;
+      if (typeof preset.layout === 'string') article.dataset.layout = preset.layout;
       if (typeof preset.thumbnail === 'string' && /^thumbnails\/[a-z0-9-]+\.webp$/.test(preset.thumbnail)) {
         const image = document.createElement('img');
         image.alt = '';
@@ -52,11 +54,28 @@ async function showCatalog() {
       }
       (isEvent ? events : regular).append(card);
     }
-    for (const [id, cards] of [['presets', regular], ['events', events]]) {
-      const grid = document.getElementById(id);
-      grid.parentElement.hidden = !cards.childElementCount;
-      grid.replaceChildren(cards);
+    const regularGrid = document.querySelector('#presets');
+    const eventGrid = document.querySelector('#events');
+    regularGrid.replaceChildren(regular);
+    eventGrid.replaceChildren(events);
+    const filters = document.querySelector('.catalog-filters');
+    const buttons = filters.querySelectorAll('[data-filter]');
+    const empty = document.querySelector('#filter-empty');
+    function filter(active) {
+      const selected = active.dataset.filter;
+      for (const button of buttons) button.setAttribute('aria-pressed', String(button === active));
+      for (const grid of [eventGrid, regularGrid]) {
+        for (const card of grid.children) {
+          const matches = selected === 'event' ? grid === eventGrid : selected === 'all' || card.dataset.layout === selected;
+          card.hidden = !matches;
+        }
+        grid.parentElement.hidden = !grid.querySelector('article:not([hidden])');
+      }
+      empty.hidden = !eventGrid.parentElement.hidden || !regularGrid.parentElement.hidden;
     }
+    for (const button of buttons) button.onclick = () => filter(button);
+    filter(buttons[0]);
+    filters.hidden = false;
     status.hidden = true;
   } catch {
     status.textContent = 'カタログを読み込めませんでした。ページを再読み込みしてください。';

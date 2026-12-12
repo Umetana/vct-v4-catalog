@@ -4,8 +4,14 @@ body { width: min(1060px, calc(100% - 32px)); margin: 0 auto 52px; }
 header { padding: clamp(30px, 7vw, 78px) 0 20px; border-bottom: 1px solid #253444; margin-bottom: 24px; }
 h1 { margin: 0; font-size: clamp(26px, 4.5vw, 45px); letter-spacing: -.035em; }
 header p, .description, .version, #status { color: #b5c6d9; }
+.catalog-filters:not([hidden]) { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
+.catalog-filters button { font: inherit; color: #eff5fb; cursor: pointer; padding: 7px 12px; border: 1px solid #52697e;
+  border-radius: 6px; background: #1c2b3d; }
+.catalog-filters button:hover { background: #273a50; }
+.catalog-filters button[aria-pressed="true"] { background: #17615e; border-color: #8ce8ed; }
+.catalog-filters button:focus-visible { outline: 2px solid #8ce8ed; outline-offset: 3px; }
 .preset-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 310px), 1fr)); gap: 20px; }
-main > section + section { margin-top: 28px; }
+main > section:not([hidden]) + section { margin-top: 28px; }
 article { overflow: hidden; border: 1px solid #2c4054; border-radius: 14px; background: #131e2c; }
 .preview { aspect-ratio: 16/9; position: relative; background: linear-gradient(145deg,#25354d,#101622); }
 .preview > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; }
