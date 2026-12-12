@@ -189,6 +189,38 @@
       "thumbnail": "thumbnails/night-cafe-chalkboard.webp"
     },
     {
+      "id": "comment-burger",
+      "layout": "vertical-stack",
+      "name": "コメントバーガー",
+      "description": "右側のバンズの間にコメントを上積み。パティ・トマト・レタス・チーズからカードごとに具材が決まります。",
+      "minVersion": "4.0.0-dev.17",
+      "path": "presets/comment-burger.json",
+      "thumbnail": "thumbnails/comment-burger.webp",
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "上下のバンズ",
+          "path": "assets/burger-buns-v1.webp"
+        },
+        {
+          "name": "パティ",
+          "path": "assets/burger-patty-v1.webp"
+        },
+        {
+          "name": "トマト",
+          "path": "assets/burger-tomato-v1.webp"
+        },
+        {
+          "name": "レタス",
+          "path": "assets/burger-lettuce-v1.webp"
+        },
+        {
+          "name": "チーズ",
+          "path": "assets/burger-cheese-v1.webp"
+        }
+      ]
+    },
+    {
       "id": "christmas-holly",
       "event": "クリスマス",
       "layout": "vertical-stack",

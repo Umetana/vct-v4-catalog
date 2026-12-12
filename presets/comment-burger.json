@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "layout": "vertical-stack",
+  "fontSize": 28,
+  "font": {
+    "kind": "sans"
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": false
+    },
+    {
+      "id": "name",
+      "enabled": false
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "placement": {
+    "x": 1160,
+    "y": 420,
+    "width": 650,
+    "height": 505,
+    "scale": 1
+  },
+  "stack": {
+    "direction": "up",
+    "limit": 4,
+    "gap": 3,
+    "topInset": 22,
+    "bottomInset": 10
+  },
+  "messageDisplay": {
+    "mode": "wrap"
+  },
+  "areaStyle": {
+    "opacity": 0,
+    "paddingX": 18,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/burger-buns-v1.webp",
+    "imageFit": "stretch"
+  },
+  "cardStyle": {
+    "background": "#2b1712",
+    "opacity": 100,
+    "messageColor": "#fff8e9",
+    "borderWidth": 0,
+    "radius": 12,
+    "paddingX": 0.85,
+    "paddingY": 0.45,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/burger-patty-v1.webp",
+    "images": [
+      "https://umetana.github.io/vct-v4-catalog/assets/burger-patty-v1.webp",
+      "https://umetana.github.io/vct-v4-catalog/assets/burger-tomato-v1.webp",
+      "https://umetana.github.io/vct-v4-catalog/assets/burger-lettuce-v1.webp",
+      "https://umetana.github.io/vct-v4-catalog/assets/burger-cheese-v1.webp"
+    ],
+    "imageFit": "stretch",
+    "imageOpacity": 63
+  }
+}
