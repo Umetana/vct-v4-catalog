@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "layout": "popup",
+  "fontSize": 27,
+  "font": {
+    "kind": "sans"
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": false
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "placement": {
+    "x": 296,
+    "y": 124,
+    "width": 1328,
+    "height": 832,
+    "scale": 1
+  },
+  "popup": {
+    "position": "anchor",
+    "x": 50,
+    "y": 50,
+    "spreadX": 34,
+    "spreadY": 31,
+    "scale": 100,
+    "seconds": 9,
+    "limit": 6,
+    "width": 450,
+    "tilt": 3
+  },
+  "cardStyle": {
+    "background": "#eff8ff",
+    "opacity": 0,
+    "nameColor": "#346586",
+    "messageColor": "#162940",
+    "borderWidth": 0,
+    "radius": 0,
+    "paddingX": 1.7,
+    "paddingY": 0.65,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/speech-note-bubble-v1.webp",
+    "imageFit": "stretch",
+    "textGlow": 2,
+    "textGlowSource": "custom",
+    "textGlowColor": "#eff8ff"
+  },
+  "messageDisplay": {
+    "mode": "wrap"
+  }
+}

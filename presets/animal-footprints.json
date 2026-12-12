@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "layout": "popup",
+  "fontSize": 27,
+  "font": {
+    "kind": "sans"
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": false
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "placement": {
+    "x": 296,
+    "y": 124,
+    "width": 1328,
+    "height": 832,
+    "scale": 1
+  },
+  "popup": {
+    "position": "anchor",
+    "x": 50,
+    "y": 50,
+    "spreadX": 34,
+    "spreadY": 31,
+    "scale": 100,
+    "seconds": 9,
+    "limit": 5,
+    "width": 430
+  },
+  "cardStyle": {
+    "background": "#fff2df",
+    "opacity": 100,
+    "nameColor": "#844b39",
+    "messageColor": "#3d2b29",
+    "borderColor": "#ca916e",
+    "borderWidth": 2,
+    "borderOpacity": 95,
+    "radius": 22,
+    "paddingX": 0.85,
+    "paddingY": 0.65,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/animal-paw-print-v1.webp",
+    "imageFit": "stretch",
+    "imageOpacity": 31
+  },
+  "categoryColors": true,
+  "categoryPalette": {
+    "support": {
+      "background": "#ffded2",
+      "border": "#ac5c54"
+    },
+    "membership": {
+      "background": "#e8efdc",
+      "border": "#709172"
+    }
+  },
+  "messageDisplay": {
+    "mode": "wrap"
+  }
+}

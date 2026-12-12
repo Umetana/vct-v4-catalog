@@ -257,6 +257,45 @@
       "thumbnail": "thumbnails/sticky-note-meeting.webp"
     },
     {
+      "id": "speech-bubble-memo",
+      "layout": "popup",
+      "name": "吹き出しメモ",
+      "description": "左にしっぽのある淡い青の吹き出し。角度を左右最大3°に抑え、短文も折り返した本文も読みやすく表示します。",
+      "minVersion": "4.0.0-dev.18",
+      "path": "presets/speech-bubble-memo.json",
+      "thumbnail": "thumbnails/speech-bubble-memo.webp",
+      "assets": [
+        {
+          "name": "吹き出しの背景",
+          "path": "assets/speech-note-bubble-v1.webp"
+        }
+      ]
+    },
+    {
+      "id": "judges-scorecard",
+      "layout": "popup",
+      "name": "審査員の採点札",
+      "description": "濃い枠で囲んだ採点札風のカード。名前とアイコンを省いて、点数や短いひとことを大きく見せます。",
+      "minVersion": "4.0.0-dev.14",
+      "path": "presets/judges-scorecard.json",
+      "thumbnail": "thumbnails/judges-scorecard.webp"
+    },
+    {
+      "id": "animal-footprints",
+      "layout": "popup",
+      "name": "どうぶつの足あと",
+      "description": "小さな足あとを右端に添えたクリーム色のカード。ペット配信やのんびり雑談のコメントを表示します。",
+      "minVersion": "4.0.0-dev.14",
+      "path": "presets/animal-footprints.json",
+      "thumbnail": "thumbnails/animal-footprints.webp",
+      "assets": [
+        {
+          "name": "足あとの模様",
+          "path": "assets/animal-paw-print-v1.webp"
+        }
+      ]
+    },
+    {
       "id": "christmas-holly",
       "event": "クリスマス",
       "layout": "vertical-stack",
