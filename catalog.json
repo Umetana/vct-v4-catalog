@@ -365,7 +365,7 @@
       "layout": "vertical-stack",
       "name": "ゲーミングターミナル",
       "description": "暗い半透明の台紙にシアンの輪郭光。紫に光る等幅書体のカードが右側へ上積みされ、支援カードには枠を巡る光が走ります。",
-      "minVersion": "4.0.0",
+      "minVersion": "4.0.0-dev.23",
       "path": "presets/gaming-terminal.json",
       "thumbnail": "thumbnails/gaming-terminal.webp"
     },
@@ -374,7 +374,7 @@
       "layout": "vertical-stack",
       "name": "RGBスペクトラム",
       "description": "虹色に変化する台紙の縁と、常時発光するカード。支援カードには白金色の光が枠を巡ります。",
-      "minVersion": "4.0.0",
+      "minVersion": "4.0.0-dev.23",
       "path": "presets/rgb-spectrum.json",
       "thumbnail": "thumbnails/rgb-spectrum.webp",
       "assets": [
