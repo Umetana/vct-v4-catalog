@@ -352,6 +352,25 @@
       "thumbnail": "thumbnails/news-headlines.webp"
     },
     {
+      "id": "slim-game-underbar",
+      "layout": "underbar",
+      "name": "細身Underbar",
+      "description": "文字だけの細いカードを画面下端の1レーンに表示。長文は1行で省略し、ゲーム画面に重なる高さを抑えます。",
+      "minVersion": "4.0.0-dev.14",
+      "path": "presets/slim-game-underbar.json",
+      "thumbnail": "thumbnails/slim-game-underbar.webp"
+    },
+    {
+      "id": "new-year-red-white",
+      "event": "年末年始",
+      "layout": "vertical-stack",
+      "name": "紅白の台紙",
+      "description": "紅色の台紙に白い明朝カードを右側へ上積み。門松と金の縁取りを添え、支援時は金色のきらめきが浮かびます。",
+      "minVersion": "4.0.0-dev.14",
+      "path": "presets/new-year-red-white.json",
+      "thumbnail": "thumbnails/new-year-red-white.webp"
+    },
+    {
       "id": "christmas-holly",
       "event": "クリスマス",
       "layout": "vertical-stack",
