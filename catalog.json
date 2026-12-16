@@ -370,6 +370,21 @@
       "thumbnail": "thumbnails/gaming-terminal.webp"
     },
     {
+      "id": "rgb-spectrum",
+      "layout": "vertical-stack",
+      "name": "RGBスペクトラム",
+      "description": "虹色に変化する台紙の縁と、常時発光するカード。支援カードには白金色の光が枠を巡ります。",
+      "minVersion": "4.0.0",
+      "path": "presets/rgb-spectrum.json",
+      "thumbnail": "thumbnails/rgb-spectrum.webp",
+      "assets": [
+        {
+          "name": "RGBの台紙枠",
+          "path": "assets/rgb-spectrum-frame.svg"
+        }
+      ]
+    },
+    {
       "id": "new-year-red-white",
       "event": "年末年始",
       "layout": "vertical-stack",

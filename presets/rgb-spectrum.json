@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "layout": "vertical-stack",
+  "fontSize": 24,
+  "underbar": {
+    "textMode": "ellipsis"
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": false
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "placement": {
+    "x": 96,
+    "y": 154,
+    "width": 552,
+    "height": 742,
+    "scale": 1
+  },
+  "stack": {
+    "direction": "up",
+    "limit": 5,
+    "gap": 10
+  },
+  "areaStyle": {
+    "background": "#100e20",
+    "opacity": 82,
+    "borderColor": "#8e7df5",
+    "borderWidth": 1,
+    "borderOpacity": 78,
+    "radius": 16,
+    "paddingX": 26,
+    "paddingY": 36,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/rgb-spectrum-frame.svg",
+    "imageFit": "stretch",
+    "imageOpacity": 100
+  },
+  "cardStyle": {
+    "background": "#111627",
+    "opacity": 94,
+    "gradient": "linear",
+    "gradientColor": "#19243a",
+    "gradientAngle": 112,
+    "nameColor": "#c6d8ff",
+    "messageColor": "#f8f6ff",
+    "textGlow": 0,
+    "textGlowSource": "custom",
+    "textGlowColor": "#5f82ce",
+    "borderColor": "#8499fb",
+    "borderWidth": 1,
+    "borderOpacity": 82,
+    "radius": 5,
+    "frameGlow": 8
+  },
+  "categoryColors": false,
+  "cardDecoration": {
+    "kind": "glow",
+    "target": "support"
+  },
+  "flash": {
+    "mode": "trace",
+    "colorMode": "fixed",
+    "color": "#ffdf9c",
+    "duration": 3,
+    "strength": 80
+  },
+  "font": {
+    "kind": "mono"
+  },
+  "memberCommentColor": false,
+  "giftColor": {
+    "enabled": false,
+    "background": 90,
+    "border": 100
+  }
+}
