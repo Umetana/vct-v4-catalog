@@ -361,6 +361,15 @@
       "thumbnail": "thumbnails/slim-game-underbar.webp"
     },
     {
+      "id": "gaming-terminal",
+      "layout": "vertical-stack",
+      "name": "ゲーミングターミナル",
+      "description": "暗い半透明の台紙にシアンの輪郭光。紫に光る等幅書体のカードが右側へ上積みされ、支援カードには枠を巡る光が走ります。",
+      "minVersion": "4.0.0",
+      "path": "presets/gaming-terminal.json",
+      "thumbnail": "thumbnails/gaming-terminal.webp"
+    },
+    {
       "id": "new-year-red-white",
       "event": "年末年始",
       "layout": "vertical-stack",
