@@ -424,6 +424,15 @@
       "minVersion": "4.0.0-dev.14",
       "path": "presets/christmas-holly-emoji.json",
       "thumbnail": "thumbnails/christmas-holly-emoji.webp"
+    },
+    {
+      "id": "meteor-comments",
+      "layout": "motion",
+      "name": "流星コメント",
+      "description": "青紫のカードが光の尾を引いて斜めに降ります。支援カードには金色の光が枠を巡ります。",
+      "minVersion": "4.2.0",
+      "path": "presets/meteor-comments.json",
+      "thumbnail": "thumbnails/meteor-comments.webp"
     }
   ]
 }
