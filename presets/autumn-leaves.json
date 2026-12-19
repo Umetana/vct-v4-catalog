@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "layout": "motion",
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": false
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "fontSize": 26,
+  "font": {
+    "kind": "serif"
+  },
+  "motion": {
+    "fall": "sway",
+    "swayWidth": 55,
+    "x": 50,
+    "y": -48,
+    "spreadX": 36,
+    "spreadY": 28,
+    "speed": 165
+  },
+  "cardStyle": {
+    "background": "#71331f",
+    "opacity": 95,
+    "gradient": "linear",
+    "gradientColor": "#aa5832",
+    "gradientAngle": 140,
+    "nameColor": "#ffda99",
+    "messageColor": "#fff0d9",
+    "borderColor": "#e4a360",
+    "borderWidth": 1,
+    "borderOpacity": 90,
+    "radius": 13
+  },
+  "rain": {
+    "enabled": true,
+    "emoji": "🍂",
+    "count": 14,
+    "origin": "top",
+    "motion": "flutter",
+    "size": 36,
+    "speed": 100
+  }
+}

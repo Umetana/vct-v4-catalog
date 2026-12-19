@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "layout": "underbar",
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": false
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "fontSize": 26,
+  "font": {
+    "kind": "mono"
+  },
+  "underbar": {
+    "direction": "ltr",
+    "lanes": 1,
+    "bottom": 48,
+    "width": 610,
+    "speed": 125,
+    "gap": 70
+  },
+  "messageDisplay": {
+    "mode": "ellipsis"
+  },
+  "cardStyle": {
+    "background": "#c2d49a",
+    "opacity": 100,
+    "gradient": "linear",
+    "gradientColor": "#a4b67c",
+    "gradientAngle": 180,
+    "nameColor": "#37492c",
+    "messageColor": "#1d2d20",
+    "borderColor": "#344333",
+    "borderWidth": 2,
+    "borderOpacity": 100,
+    "radius": 3,
+    "paddingX": 1,
+    "paddingY": 0.35
+  }
+}

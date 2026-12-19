@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "layout": "motion",
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": false
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "fontSize": 27,
+  "font": {
+    "kind": "serif"
+  },
+  "motion": {
+    "fall": "slide",
+    "slideDirection": "ltr",
+    "slideX": 50,
+    "slideY": 68,
+    "slideSpreadX": 22,
+    "slideSpreadY": 23,
+    "slideHold": 2.5
+  },
+  "cardStyle": {
+    "background": "#f3f4e9",
+    "opacity": 100,
+    "nameColor": "#416b85",
+    "messageColor": "#293d4c",
+    "borderWidth": 0,
+    "radius": 8,
+    "paddingX": 1.35,
+    "paddingY": 0.6,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/airmail-card.svg",
+    "imageFit": "stretch",
+    "imageOpacity": 100
+  }
+}

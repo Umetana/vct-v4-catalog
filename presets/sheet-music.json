@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "layout": "underbar",
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": false
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "fontSize": 26,
+  "font": {
+    "kind": "serif"
+  },
+  "underbar": {
+    "direction": "rtl",
+    "lanes": 1,
+    "bottom": 40,
+    "width": 720,
+    "speed": 100,
+    "gap": 70
+  },
+  "messageDisplay": {
+    "mode": "ellipsis"
+  },
+  "cardStyle": {
+    "background": "#f4e7c6",
+    "opacity": 100,
+    "nameColor": "#775735",
+    "messageColor": "#382f26",
+    "borderWidth": 0,
+    "radius": 8,
+    "paddingX": 1.6,
+    "paddingY": 0.5,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/sheet-music-card.svg",
+    "imageFit": "stretch",
+    "imageOpacity": 100
+  }
+}

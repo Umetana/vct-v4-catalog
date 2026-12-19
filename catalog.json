@@ -478,6 +478,147 @@
       "minVersion": "4.2.0",
       "path": "presets/jellyfish-rise.json",
       "thumbnail": "thumbnails/jellyfish-rise.webp"
+    },
+    {
+      "id": "sumi-ink",
+      "layout": "vertical-stack",
+      "name": "水墨の余白",
+      "description": "墨色の縁と淡い灰色の台紙。明朝のコメントを左側に上積みし、静かな朗読や雑談に合わせます。",
+      "minVersion": "4.0.0",
+      "path": "presets/sumi-ink.json",
+      "thumbnail": "thumbnails/sumi-ink.webp",
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "水墨の台紙",
+          "path": "assets/sumi-ink-paper.svg"
+        }
+      ]
+    },
+    {
+      "id": "stained-glass-window",
+      "layout": "vertical-stack",
+      "name": "ステンドグラス窓",
+      "description": "色ガラスを組んだ窓枠に、深い藍色のカードを上積み。支援カードには金色の光が巡ります。",
+      "minVersion": "4.0.0",
+      "path": "presets/stained-glass-window.json",
+      "thumbnail": "thumbnails/stained-glass-window.webp",
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "ステンドグラスの窓枠",
+          "path": "assets/stained-glass-window.svg"
+        }
+      ]
+    },
+    {
+      "id": "amusement-ticket",
+      "layout": "popup",
+      "name": "遊園地の入場券",
+      "description": "縞模様の縁と切り取り線がある入場券。画面中央付近に少し傾いて現れます。",
+      "minVersion": "4.0.0",
+      "path": "presets/amusement-ticket.json",
+      "thumbnail": "thumbnails/amusement-ticket.webp",
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "入場券のカード背景",
+          "path": "assets/amusement-ticket.svg"
+        }
+      ]
+    },
+    {
+      "id": "velvet-theatre",
+      "layout": "vertical-stack",
+      "name": "劇場のビロード",
+      "description": "深い葡萄色の台紙と金縁のカード。右側に上積みし、支援時は金色の光が枠を巡ります。",
+      "minVersion": "4.0.0",
+      "path": "presets/velvet-theatre.json",
+      "thumbnail": "thumbnails/velvet-theatre.webp"
+    },
+    {
+      "id": "road-signs",
+      "layout": "popup",
+      "name": "道路標識ポップ",
+      "description": "黄色い標識を思わせる太い黒枠のカードが画面に登場。短い合図や実況に向きます。",
+      "minVersion": "4.0.0",
+      "path": "presets/road-signs.json",
+      "thumbnail": "thumbnails/road-signs.webp"
+    },
+    {
+      "id": "lcd-calculator",
+      "layout": "underbar",
+      "name": "液晶電卓ライン",
+      "description": "淡い黄緑の液晶色と黒い等幅文字。細い1レーンを左から右へ流します。",
+      "minVersion": "4.0.0",
+      "path": "presets/lcd-calculator.json",
+      "thumbnail": "thumbnails/lcd-calculator.webp"
+    },
+    {
+      "id": "sheet-music",
+      "layout": "underbar",
+      "name": "楽譜のしおり",
+      "description": "五線と音符を添えた紙色のカードが、画面下をゆっくり横流し。音楽配信のひとことに。",
+      "minVersion": "4.0.0",
+      "path": "presets/sheet-music.json",
+      "thumbnail": "thumbnails/sheet-music.webp",
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "五線と音符のカード背景",
+          "path": "assets/sheet-music-card.svg"
+        }
+      ]
+    },
+    {
+      "id": "autumn-leaves",
+      "layout": "motion",
+      "name": "紅葉の舞い",
+      "description": "紅葉色のカードが左右に揺れながら降下。支援時には🍂が画面を舞います。",
+      "minVersion": "4.2.0",
+      "path": "presets/autumn-leaves.json",
+      "thumbnail": "thumbnails/autumn-leaves.webp"
+    },
+    {
+      "id": "airmail-slide",
+      "layout": "motion",
+      "name": "紙飛行機の便り",
+      "description": "縁を縞で飾った航空便のカードが横から入り、ひと息止まって反対側へ抜けます。",
+      "minVersion": "4.2.0",
+      "path": "presets/airmail-slide.json",
+      "thumbnail": "thumbnails/airmail-slide.webp",
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "航空便のカード背景",
+          "path": "assets/airmail-card.svg"
+        }
+      ]
+    },
+    {
+      "id": "manga-burst",
+      "layout": "popup",
+      "name": "漫画の集中線",
+      "description": "白黒の集中線を添えたカードが中央付近に登場。本文が小さく震えて驚きを表します。",
+      "minVersion": "4.2.0",
+      "path": "presets/manga-burst.json",
+      "thumbnail": "thumbnails/manga-burst.webp",
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "集中線のカード背景",
+          "path": "assets/manga-burst.svg"
+        }
+      ]
+    },
+    {
+      "id": "morning-weather",
+      "layout": "vertical-stack",
+      "name": "朝の天気予報",
+      "description": "朝空色の台紙と明るいカードを左側に下積み。支援時に小さな雲がふわりと浮かびます。",
+      "minVersion": "4.0.0",
+      "path": "presets/morning-weather.json",
+      "thumbnail": "thumbnails/morning-weather.webp"
     }
   ]
 }

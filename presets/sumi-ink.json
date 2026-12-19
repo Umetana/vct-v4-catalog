@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "layout": "vertical-stack",
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": false
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "fontSize": 26,
+  "font": {
+    "kind": "serif"
+  },
+  "placement": {
+    "x": 96,
+    "y": 120,
+    "width": 560,
+    "height": 840,
+    "scale": 1
+  },
+  "stack": {
+    "direction": "up",
+    "limit": 6,
+    "gap": 10,
+    "fit": true
+  },
+  "messageDisplay": {
+    "mode": "wrap"
+  },
+  "areaStyle": {
+    "background": "#f1efe6",
+    "opacity": 98,
+    "gradient": "linear",
+    "gradientColor": "#d5d5cc",
+    "gradientAngle": 165,
+    "borderColor": "#343b3b",
+    "borderWidth": 2,
+    "borderOpacity": 95,
+    "radius": 2,
+    "paddingX": 28,
+    "paddingY": 88,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/sumi-ink-paper.svg",
+    "imageFit": "stretch",
+    "imageOpacity": 100
+  },
+  "cardStyle": {
+    "background": "#faf8ef",
+    "opacity": 94,
+    "nameColor": "#505957",
+    "messageColor": "#222a29",
+    "borderColor": "#7c8580",
+    "borderWidth": 1,
+    "borderOpacity": 75,
+    "radius": 2,
+    "paddingX": 0.9,
+    "paddingY": 0.55
+  }
+}

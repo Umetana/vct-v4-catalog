@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "layout": "popup",
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": false
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "fontSize": 31,
+  "font": {
+    "kind": "sans"
+  },
+  "placement": {
+    "x": 100,
+    "y": 90,
+    "width": 1720,
+    "height": 900,
+    "scale": 1
+  },
+  "popup": {
+    "position": "anchor",
+    "x": 50,
+    "y": 50,
+    "spreadX": 25,
+    "spreadY": 22,
+    "width": 500,
+    "scale": 100,
+    "tilt": 3,
+    "seconds": 8,
+    "limit": 4
+  },
+  "messageDisplay": {
+    "mode": "wrap"
+  },
+  "messageMotion": "shake",
+  "cardStyle": {
+    "background": "#fffdf6",
+    "opacity": 100,
+    "nameColor": "#41403c",
+    "messageColor": "#171717",
+    "borderWidth": 0,
+    "radius": 5,
+    "paddingX": 1.7,
+    "paddingY": 0.8,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/manga-burst.svg",
+    "imageFit": "stretch",
+    "imageOpacity": 100
+  }
+}

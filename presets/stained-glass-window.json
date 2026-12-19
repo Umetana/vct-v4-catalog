@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "layout": "vertical-stack",
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": false
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "fontSize": 26,
+  "font": {
+    "kind": "serif"
+  },
+  "placement": {
+    "x": 1240,
+    "y": 120,
+    "width": 560,
+    "height": 840,
+    "scale": 1
+  },
+  "stack": {
+    "direction": "up",
+    "limit": 4,
+    "gap": 10,
+    "fit": true
+  },
+  "messageDisplay": {
+    "mode": "wrap"
+  },
+  "areaStyle": {
+    "background": "#17263f",
+    "opacity": 100,
+    "borderColor": "#c9a45f",
+    "borderWidth": 2,
+    "borderOpacity": 100,
+    "radius": 24,
+    "paddingX": 32,
+    "paddingY": 125,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/stained-glass-window.svg",
+    "imageFit": "stretch",
+    "imageOpacity": 100
+  },
+  "cardStyle": {
+    "background": "#18243c",
+    "opacity": 94,
+    "gradient": "linear",
+    "gradientColor": "#263853",
+    "gradientAngle": 125,
+    "nameColor": "#f0d39c",
+    "messageColor": "#f7f2e8",
+    "borderColor": "#a68d62",
+    "borderWidth": 1,
+    "borderOpacity": 85,
+    "radius": 7,
+    "paddingX": 0.85,
+    "paddingY": 0.55
+  },
+  "cardDecoration": {
+    "kind": "glow",
+    "target": "support"
+  },
+  "flash": {
+    "mode": "trace",
+    "colorMode": "fixed",
+    "color": "#f0d68e",
+    "duration": 3,
+    "strength": 60
+  }
+}

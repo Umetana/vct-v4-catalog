@@ -12,3 +12,5 @@ VCT Comment Builder向けの公開プリセット一覧です。
 - 「月あかりの台紙」「アンバー書斎」「ラムネスタンド」の生成画像は各作例用に作成した素材です。
 - 「コメントバーガー」のバンズと具材4種には、組み込みimagegenでこの作例向けに生成した画像を使っています。
 - 「聖夜のヒイラギ枠」の角飾りは、[VCT Christmas Stage FXの生成画像](https://github.com/Umetana/vcreatortools-one/tree/main/VCT_Christmas_StageFX_V3/assets)をWebPに変換したものです。権利表記は[素材のMITライセンス](assets/LICENSE-christmas.txt)を参照してください。
+- 「ステンドグラス窓」「遊園地の入場券」「楽譜のしおり」「漫画の集中線」「紙飛行機の便り」には、各作例向けにAIを使って制作したSVG素材を同梱しています。
+- 「水墨の余白」の台紙にも、AIを使って制作したSVG素材を同梱しています。
