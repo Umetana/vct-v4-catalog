@@ -433,6 +433,51 @@
       "minVersion": "4.2.0",
       "path": "presets/meteor-comments.json",
       "thumbnail": "thumbnails/meteor-comments.webp"
+    },
+    {
+      "id": "botanical-specimen",
+      "layout": "vertical-stack",
+      "name": "植物標本の台紙",
+      "description": "生成りの台紙に深緑の文字と葉の飾り。右側に落ち着いた標本札のようなコメントを積みます。",
+      "minVersion": "4.0.0",
+      "path": "presets/botanical-specimen.json",
+      "thumbnail": "thumbnails/botanical-specimen.webp"
+    },
+    {
+      "id": "retro-dialogue",
+      "layout": "popup",
+      "name": "レトロRPG会話窓",
+      "description": "画面下寄りの会話窓に金縁の紺色カードを表示。本文が一文字ずつ現れます。",
+      "minVersion": "4.1.0",
+      "path": "presets/retro-dialogue.json",
+      "thumbnail": "thumbnails/retro-dialogue.webp"
+    },
+    {
+      "id": "cassette-deck",
+      "layout": "underbar",
+      "name": "カセットデッキ帯",
+      "description": "深い青緑と琥珀色のラベル風カードを、画面下の2レーンに流します。",
+      "minVersion": "4.0.0",
+      "path": "presets/cassette-deck.json",
+      "thumbnail": "thumbnails/cassette-deck.webp"
+    },
+    {
+      "id": "gacha-capsule",
+      "layout": "popup",
+      "name": "ガチャカプセル",
+      "description": "桃色と水色の丸いカプセルが画面内に登場。支援カードには星がきらめきます。",
+      "minVersion": "4.0.0",
+      "path": "presets/gacha-capsule.json",
+      "thumbnail": "thumbnails/gacha-capsule.webp"
+    },
+    {
+      "id": "jellyfish-rise",
+      "layout": "motion",
+      "name": "クラゲの浮遊",
+      "description": "淡い青緑のカードが左右に漂いながら下から浮上し、上端に向けてゆっくり消えます。",
+      "minVersion": "4.2.0",
+      "path": "presets/jellyfish-rise.json",
+      "thumbnail": "thumbnails/jellyfish-rise.webp"
     }
   ]
 }
