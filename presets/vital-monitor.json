@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "layout": "underbar",
+  "fontSize": 24,
+  "font": {
+    "kind": "mono"
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": false
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "underbar": {
+    "textMode": "ellipsis",
+    "direction": "rtl",
+    "lanes": 1,
+    "bottom": 48,
+    "width": 700,
+    "speed": 200
+  },
+  "messageDisplay": {
+    "mode": "ellipsis"
+  },
+  "cardStyle": {
+    "background": "#04120a",
+    "opacity": 88,
+    "nameColor": "#2dff8f",
+    "messageColor": "#d6ffe8",
+    "borderColor": "#2dff8f",
+    "borderWidth": 1,
+    "borderOpacity": 70,
+    "radius": 4,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/vital-ecg-card.svg",
+    "imageFit": "stretch",
+    "imageOpacity": 80,
+    "paddingY": 0.85
+  },
+  "categoryColors": false,
+  "cardDecoration": {
+    "kind": "glow",
+    "target": "support"
+  },
+  "flash": {
+    "mode": "trace",
+    "colorMode": "fixed",
+    "color": "#2dff8f",
+    "duration": 3,
+    "strength": 70
+  }
+}

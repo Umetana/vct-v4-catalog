@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "layout": "motion",
+  "fontSize": 26,
+  "font": {
+    "kind": "sans"
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": false
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "motion": {
+    "fall": "slide",
+    "slideDirection": "ltr",
+    "slideX": 50,
+    "slideY": 74,
+    "slideSpreadX": 22,
+    "slideSpreadY": 20,
+    "slideHold": 2
+  },
+  "cardStyle": {
+    "background": "#183d75",
+    "opacity": 100,
+    "nameColor": "#ffe16b",
+    "messageColor": "#fff8e5",
+    "borderWidth": 0,
+    "radius": 8,
+    "paddingX": 1.8,
+    "paddingY": 0.7,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/shopping-telop-card.svg",
+    "imageFit": "stretch",
+    "imageOpacity": 100
+  },
+  "categoryColors": false,
+  "cardDecoration": {
+    "kind": "glow",
+    "target": "support"
+  },
+  "flash": {
+    "mode": "trace",
+    "colorMode": "fixed",
+    "color": "#d6001c",
+    "duration": 3,
+    "strength": 75
+  },
+  "messageDisplay": {
+    "mode": "ellipsis"
+  }
+}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 820" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fdf9f0"/>
+      <stop offset="100%" stop-color="#f3ead8"/>
+    </linearGradient>
+    <pattern id="lines" width="520" height="32" patternUnits="userSpaceOnUse">
+      <line x1="22" y1="31" x2="498" y2="31" stroke="#8eb4cf" stroke-width="1" opacity="0.45"/>
+    </pattern>
+  </defs>
+  <rect width="520" height="820" fill="url(#paper)"/>
+  <rect y="64" width="520" height="720" fill="url(#lines)"/>
+  <line x1="56" y1="0" x2="56" y2="820" stroke="#c86b64" stroke-width="1.5" opacity="0.52"/>
+  <line x1="0" y1="64" x2="520" y2="64" stroke="#c86b64" stroke-width="2" opacity="0.65"/>
+  <line x1="0" y1="70" x2="520" y2="70" stroke="#c86b64" stroke-width="0.9" opacity="0.42"/>
+  <rect x="8" y="8" width="504" height="804" rx="10" fill="none" stroke="#8e7760" stroke-width="2" opacity="0.45"/>
+  <circle cx="260" cy="792" r="10" fill="#d9cebb" stroke="#9e8b74" stroke-width="1.5" opacity="0.8"/>
+</svg>

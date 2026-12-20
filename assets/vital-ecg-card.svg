@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 110" preserveAspectRatio="none">
+<g fill="none" stroke="#17c466" stroke-width="1" opacity=".25"><path d="M0 20H600M0 40H600M0 60H600M0 80H600M0 100H600"/><path d="M60 0V110M120 0V110M180 0V110M240 0V110M300 0V110M360 0V110M420 0V110M480 0V110M540 0V110"/></g>
+<path d="M0 95H85l8-4 7 4h25l8 5 9-22 9 29 9-12h120l8-4 7 4h25l8 5 9-22 9 29 9-12h140l8-4 7 4h85" fill="none" stroke="#2dff8f" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

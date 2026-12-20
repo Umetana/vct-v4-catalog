@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "layout": "popup",
+  "fontSize": 25,
+  "font": {
+    "kind": "serif"
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": false
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "placement": {
+    "x": 120,
+    "y": 90,
+    "width": 1680,
+    "height": 900,
+    "scale": 1
+  },
+  "popup": {
+    "position": "anchor",
+    "x": 50,
+    "y": 50,
+    "spreadX": 28,
+    "spreadY": 24,
+    "width": 490,
+    "scale": 100,
+    "tilt": 4,
+    "seconds": 9,
+    "limit": 5
+  },
+  "messageDisplay": {
+    "mode": "wrap"
+  },
+  "cardStyle": {
+    "background": "#f8f4eb",
+    "opacity": 100,
+    "nameColor": "#354f7a",
+    "messageColor": "#282a30",
+    "borderColor": "#b8a87e",
+    "borderWidth": 1,
+    "borderOpacity": 82,
+    "radius": 8,
+    "paddingX": 1.35,
+    "paddingY": 0.75,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/marbled-paper-v1.webp",
+    "imageFit": "stretch",
+    "imageOpacity": 100
+  },
+  "categoryColors": true,
+  "categoryPalette": {
+    "membership": {
+      "background": "#edf3f0",
+      "border": "#4a7f6c"
+    },
+    "support": {
+      "background": "#fbf3e0",
+      "border": "#c59843"
+    }
+  },
+  "cardDecoration": {
+    "kind": "stars",
+    "target": "support"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "layout": "vertical-stack",
+  "fontSize": 24,
+  "font": {
+    "kind": "serif"
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": true
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "memberCommentColor": false,
+  "placement": {
+    "x": 1300,
+    "y": 110,
+    "width": 520,
+    "height": 820,
+    "scale": 1
+  },
+  "stack": {
+    "direction": "up",
+    "limit": 6,
+    "gap": 12
+  },
+  "areaStyle": {
+    "background": "#d8e1df",
+    "opacity": 96,
+    "borderColor": "#536e73",
+    "borderWidth": 2,
+    "borderOpacity": 88,
+    "radius": 16,
+    "paddingX": 26,
+    "paddingY": 44,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/pottery-board-v1.webp",
+    "imageFit": "cover",
+    "imageOpacity": 96
+  },
+  "cardStyle": {
+    "background": "#fcfaf4",
+    "opacity": 88,
+    "nameColor": "#2f5761",
+    "messageColor": "#2a2b29",
+    "borderColor": "#8b9ea1",
+    "borderWidth": 1,
+    "borderOpacity": 72,
+    "radius": 8
+  },
+  "categoryColors": true,
+  "categoryPalette": {
+    "membership": {
+      "background": "#eaf4ef",
+      "border": "#3c7c66"
+    },
+    "support": {
+      "background": "#fbf0dc",
+      "border": "#b87a38"
+    }
+  }
+}

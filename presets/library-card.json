@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "layout": "vertical-stack",
+  "fontSize": 24,
+  "font": {
+    "kind": "serif"
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": true
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "memberCommentColor": false,
+  "placement": {
+    "x": 96,
+    "y": 110,
+    "width": 520,
+    "height": 820,
+    "scale": 1
+  },
+  "stack": {
+    "direction": "down",
+    "limit": 6,
+    "gap": 10,
+    "fit": true
+  },
+  "areaStyle": {
+    "background": "#f7f0e2",
+    "opacity": 96,
+    "borderColor": "#59473a",
+    "borderWidth": 3,
+    "borderOpacity": 92,
+    "radius": 14,
+    "paddingX": 28,
+    "paddingY": 62,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/library-card-sheet.svg",
+    "imageFit": "cover",
+    "imageOpacity": 96,
+    "topLeft": "📖",
+    "decorationSize": 28,
+    "decorationOpacity": 88,
+    "decorationInset": 12
+  },
+  "cardStyle": {
+    "background": "#fffdf7",
+    "opacity": 90,
+    "nameColor": "#8f3834",
+    "messageColor": "#242c38",
+    "borderColor": "#b8a992",
+    "borderWidth": 1,
+    "borderOpacity": 78,
+    "radius": 6
+  },
+  "categoryColors": true,
+  "categoryPalette": {
+    "membership": {
+      "background": "#edf5ef",
+      "border": "#3b7a62"
+    },
+    "support": {
+      "background": "#fff2dc",
+      "border": "#c2782c"
+    }
+  }
+}

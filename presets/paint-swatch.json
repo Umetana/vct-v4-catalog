@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "layout": "popup",
+  "fontSize": 24,
+  "font": {
+    "kind": "sans"
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": false
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "placement": {
+    "x": 120,
+    "y": 90,
+    "width": 1680,
+    "height": 900,
+    "scale": 1
+  },
+  "popup": {
+    "position": "anchor",
+    "x": 50,
+    "y": 50,
+    "spreadX": 28,
+    "spreadY": 24,
+    "width": 500,
+    "scale": 100,
+    "tilt": 5,
+    "seconds": 8,
+    "limit": 6
+  },
+  "messageDisplay": {
+    "mode": "wrap"
+  },
+  "cardStyle": {
+    "background": "#ffffff",
+    "opacity": 100,
+    "nameColor": "#2b3a4a",
+    "messageColor": "#1f2429",
+    "borderColor": "#cfd6df",
+    "borderWidth": 1,
+    "borderOpacity": 90,
+    "radius": 8,
+    "paddingX": 1.15,
+    "paddingY": 0.65,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/paint-swatch-cobalt.svg",
+    "images": [
+      "https://umetana.github.io/vct-v4-catalog/assets/paint-swatch-cobalt.svg",
+      "https://umetana.github.io/vct-v4-catalog/assets/paint-swatch-coral.svg",
+      "https://umetana.github.io/vct-v4-catalog/assets/paint-swatch-sage.svg"
+    ],
+    "imageFit": "stretch",
+    "imageOpacity": 100
+  },
+  "categoryColors": true,
+  "categoryPalette": {
+    "membership": {
+      "background": "#eff7f3",
+      "border": "#3c735d"
+    },
+    "support": {
+      "background": "#fff4e5",
+      "border": "#d9822b"
+    }
+  },
+  "cardDecoration": {
+    "kind": "stars",
+    "target": "support"
+  }
+}

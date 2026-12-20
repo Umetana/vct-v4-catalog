@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "layout": "motion",
+  "fontSize": 26,
+  "font": {
+    "kind": "sans"
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": false
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "motion": {
+    "fall": "sway",
+    "x": 50,
+    "y": -80,
+    "spreadX": 45,
+    "spreadY": 200,
+    "speed": 95
+  },
+  "cardStyle": {
+    "background": "#e8f4ff",
+    "opacity": 100,
+    "nameColor": "#3b6fa0",
+    "messageColor": "#1d3550",
+    "borderWidth": 0,
+    "radius": 18,
+    "paddingX": 1.4,
+    "paddingY": 0.6,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/snow-crystal-card.svg",
+    "imageFit": "stretch",
+    "imageOpacity": 100
+  },
+  "categoryColors": false,
+  "cardDecoration": {
+    "kind": "glow",
+    "target": "support"
+  },
+  "flash": {
+    "mode": "halo",
+    "colorMode": "fixed",
+    "color": "#ffffff",
+    "duration": 3,
+    "strength": 60
+  },
+  "rain": {
+    "enabled": true,
+    "emoji": "❄️",
+    "count": 9,
+    "motion": "float"
+  }
+}

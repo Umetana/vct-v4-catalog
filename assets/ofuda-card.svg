@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 130" preserveAspectRatio="none">
+<defs><linearGradient id="p" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#efe0b0"/><stop offset=".6" stop-color="#e2cd93"/><stop offset="1" stop-color="#d1b97c"/></linearGradient>
+<radialGradient id="s" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#8a5a2a" stop-opacity=".35"/><stop offset="1" stop-color="#8a5a2a" stop-opacity="0"/></radialGradient></defs>
+<rect x="3" y="3" width="594" height="124" rx="3" fill="url(#p)" stroke="#a31515" stroke-width="3"/>
+<rect x="10" y="10" width="580" height="110" fill="none" stroke="#a31515" stroke-width="1.2"/>
+<ellipse cx="340" cy="30" rx="60" ry="22" fill="url(#s)"/><ellipse cx="150" cy="105" rx="70" ry="20" fill="url(#s)"/>
+<g stroke="#b01818" stroke-width="3" stroke-linecap="round" fill="none">
+<path d="M22 24L32 42L14 60L32 78L22 96"/><path d="M38 28V100M38 52H46"/>
+<path d="M578 24L568 42L586 60L568 78L578 96"/><path d="M562 28V100M562 52H554"/></g>
+<circle cx="578" cy="108" r="8" fill="#b01818" opacity=".9"/>
+</svg>

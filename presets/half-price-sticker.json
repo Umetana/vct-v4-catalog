@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "layout": "popup",
+  "fontSize": 26,
+  "font": {
+    "kind": "sans"
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": false
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "placement": {
+    "x": 90,
+    "y": 80,
+    "width": 1740,
+    "height": 920,
+    "scale": 1
+  },
+  "popup": {
+    "position": "anchor",
+    "x": 50,
+    "y": 54,
+    "spreadX": 30,
+    "spreadY": 26,
+    "width": 560,
+    "scale": 100,
+    "tilt": 6,
+    "seconds": 9,
+    "limit": 6
+  },
+  "messageDisplay": {
+    "mode": "ellipsis"
+  },
+  "cardStyle": {
+    "background": "#ffe92e",
+    "opacity": 100,
+    "nameColor": "#c4161c",
+    "messageColor": "#2a1a00",
+    "borderWidth": 0,
+    "radius": 10,
+    "paddingX": 1.8,
+    "paddingY": 0.65,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/half-price-card.svg",
+    "imageFit": "stretch",
+    "imageOpacity": 100
+  },
+  "categoryColors": false,
+  "cardDecoration": {
+    "kind": "glow",
+    "target": "support"
+  },
+  "flash": {
+    "mode": "trace",
+    "colorMode": "fixed",
+    "color": "#ff4d3d",
+    "duration": 3,
+    "strength": 70
+  }
+}

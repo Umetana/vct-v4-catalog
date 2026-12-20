@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "layout": "underbar",
+  "fontSize": 24,
+  "font": {
+    "kind": "sans"
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": true
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "underbar": {
+    "textMode": "ellipsis",
+    "direction": "rtl",
+    "lanes": 1,
+    "bottom": 32,
+    "width": 760
+  },
+  "messageDisplay": {
+    "mode": "ellipsis"
+  },
+  "cardStyle": {
+    "background": "#221f38",
+    "opacity": 94,
+    "nameColor": "#ffd1b3",
+    "messageColor": "#fffaf2",
+    "borderColor": "#c9a0b8",
+    "borderWidth": 1,
+    "borderOpacity": 78,
+    "radius": 14,
+    "paddingX": 1.2,
+    "paddingY": 0.65,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/twilight-cloud-v1.webp",
+    "imageFit": "cover",
+    "imageOpacity": 68
+  },
+  "categoryColors": true,
+  "categoryPalette": {
+    "membership": {
+      "background": "#24313d",
+      "border": "#88d4c5"
+    },
+    "support": {
+      "background": "#3b2430",
+      "border": "#ffb680"
+    }
+  },
+  "cardDecoration": {
+    "kind": "glow",
+    "target": "support"
+  },
+  "flash": {
+    "mode": "halo",
+    "colorMode": "fixed",
+    "color": "#ffd0a6",
+    "duration": 3,
+    "strength": 55
+  }
+}

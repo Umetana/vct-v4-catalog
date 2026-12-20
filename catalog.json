@@ -685,6 +685,232 @@
       "minVersion": "4.0.0",
       "path": "presets/strawberry-showcase.json",
       "thumbnail": "thumbnails/strawberry-showcase.webp"
+    },
+    {
+      "id": "library-card",
+      "layout": "vertical-stack",
+      "name": "図書カード",
+      "description": "生成りの図書カード台紙に、明朝のコメントを左側へ下積み。読書や作業、静かな雑談に合わせやすいデザインです。",
+      "minVersion": "4.0.0",
+      "path": "presets/library-card.json",
+      "thumbnail": "thumbnails/library-card.webp",
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "図書カードの台紙",
+          "path": "assets/library-card-sheet.svg"
+        }
+      ]
+    },
+    {
+      "id": "paint-swatch",
+      "layout": "popup",
+      "name": "色見本チップ",
+      "description": "右端に青・珊瑚・若草の帯を持つ色見本風カードが中央付近に少し傾いて登場。カードごとに色がランダムに決まります。",
+      "minVersion": "4.0.0",
+      "path": "presets/paint-swatch.json",
+      "thumbnail": "thumbnails/paint-swatch.webp",
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "色見本（コバルト）",
+          "path": "assets/paint-swatch-cobalt.svg"
+        },
+        {
+          "name": "色見本（コーラル）",
+          "path": "assets/paint-swatch-coral.svg"
+        },
+        {
+          "name": "色見本（セージ）",
+          "path": "assets/paint-swatch-sage.svg"
+        }
+      ]
+    },
+    {
+      "id": "route-map-belt",
+      "layout": "underbar",
+      "name": "路線図の停車駅帯",
+      "description": "明るい白地に青緑と紺の路線ラインを添えたカードが、画面下の1レーンを右から左へ流れます。",
+      "minVersion": "4.0.0",
+      "path": "presets/route-map-belt.json",
+      "thumbnail": "thumbnails/route-map-belt.webp",
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "路線図のカード背景",
+          "path": "assets/route-map-card.svg"
+        }
+      ]
+    },
+    {
+      "id": "paper-lantern-rise",
+      "layout": "motion",
+      "name": "夜空のランタン",
+      "description": "琥珀色の紙ランタンを添えたカードが、夜空を浮かぶように下から上へ昇ります。",
+      "minVersion": "4.2.0",
+      "path": "presets/paper-lantern-rise.json",
+      "thumbnail": "thumbnails/paper-lantern-rise.webp",
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "夜空の紙ランタンのカード背景",
+          "path": "assets/night-paper-lantern-card.svg"
+        }
+      ]
+    },
+    {
+      "id": "pottery-kiln",
+      "layout": "vertical-stack",
+      "name": "陶器の台紙",
+      "description": "貫入と釉薬のムラを持つ灰青色の陶器台紙に、生成りの明朝カードを右側へ上積み。お茶や作業雑談に。",
+      "minVersion": "4.0.0",
+      "path": "presets/pottery-kiln.json",
+      "thumbnail": "thumbnails/pottery-kiln.webp",
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "陶器台紙の質感画像",
+          "path": "assets/pottery-board-v1.webp"
+        }
+      ]
+    },
+    {
+      "id": "marbled-paper-note",
+      "layout": "popup",
+      "name": "マーブリングの便箋",
+      "description": "縁に青と金のマーブリング模様が広がる乳白の便箋。中央付近に少し傾いて現れ、支援時に星がきらめきます。",
+      "minVersion": "4.0.0",
+      "path": "presets/marbled-paper-note.json",
+      "thumbnail": "thumbnails/marbled-paper-note.webp",
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "マーブリング紙のカード背景",
+          "path": "assets/marbled-paper-v1.webp"
+        }
+      ]
+    },
+    {
+      "id": "twilight-cloud-belt",
+      "layout": "underbar",
+      "name": "夕暮れの雲帯",
+      "description": "茜と藤と藍が溶け合う水彩夕雲を背景にしたカードが画面下の1レーンを横流し。支援時は淡い光が輪郭を包みます。",
+      "minVersion": "4.0.0",
+      "path": "presets/twilight-cloud-belt.json",
+      "thumbnail": "thumbnails/twilight-cloud-belt.webp",
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "水彩夕雲のカード背景",
+          "path": "assets/twilight-cloud-v1.webp"
+        }
+      ]
+    },
+    {
+      "id": "half-price-sticker",
+      "layout": "popup",
+      "name": "半額シール",
+      "description": "黄色い値引きシール風のカードが、少し傾いて画面中央付近に貼られます。左端の赤い帯が「半額」を示し、支援カードには赤い光が枠を巡ります。",
+      "minVersion": "4.0.0",
+      "path": "presets/half-price-sticker.json",
+      "thumbnail": "thumbnails/half-price-sticker.webp",
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "値引きシールのカード背景",
+          "path": "assets/half-price-card.svg"
+        }
+      ]
+    },
+    {
+      "id": "fake-os-error",
+      "layout": "popup",
+      "name": "架空OSの警告窓",
+      "description": "灰色の警告ウィンドウに赤い警告アイコンを添えたポップアップ。コメントが架空のOSの警告として現れます。",
+      "minVersion": "4.0.0",
+      "path": "presets/fake-os-error.json",
+      "thumbnail": "thumbnails/fake-os-error.webp",
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "ダイアログのカード背景",
+          "path": "assets/fake-os-error-card.svg"
+        }
+      ]
+    },
+    {
+      "id": "ofuda-talisman",
+      "layout": "popup",
+      "name": "御札",
+      "description": "黄ばんだ紙に朱色の縁と呪符風の飾りを添えたカード。少し傾いて現れ、支援カードには赤い光が枠を巡ります。ホラーや怪談向けです。",
+      "minVersion": "4.0.0",
+      "path": "presets/ofuda-talisman.json",
+      "thumbnail": "thumbnails/ofuda-talisman.webp",
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "御札のカード背景",
+          "path": "assets/ofuda-card.svg"
+        }
+      ]
+    },
+    {
+      "id": "shopping-telop",
+      "layout": "motion",
+      "name": "通販番組テロップ",
+      "description": "青紫の画面に金と赤の帯を添えた通販風テロップが、左から滑り込み、ひと息止まって右へ抜けます。",
+      "minVersion": "4.2.0",
+      "path": "presets/shopping-telop.json",
+      "thumbnail": "thumbnails/shopping-telop.webp",
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "テロップのカード背景",
+          "path": "assets/shopping-telop-card.svg"
+        }
+      ]
+    },
+    {
+      "id": "vital-monitor",
+      "layout": "underbar",
+      "name": "バイタルモニター",
+      "description": "黒地に緑の心電図ラインを重ねた細いカードが、画面下の1レーンを右から左へ流れます。支援カードには緑の光が枠を巡ります。",
+      "minVersion": "4.0.0",
+      "path": "presets/vital-monitor.json",
+      "thumbnail": "thumbnails/vital-monitor.webp",
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "心電図のカード背景",
+          "path": "assets/vital-ecg-card.svg"
+        }
+      ]
+    },
+    {
+      "id": "snow-crystal",
+      "layout": "motion",
+      "name": "雪の結晶",
+      "description": "雪の結晶を添えた白いカードが左右に揺れながら降ります。画面には淡い雪が浮かびます。",
+      "minVersion": "4.2.0",
+      "path": "presets/snow-crystal.json",
+      "thumbnail": "thumbnails/snow-crystal.webp",
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "雪の結晶のカード背景",
+          "path": "assets/snow-crystal-card.svg"
+        }
+      ],
+      "event": "冬"
+    },
+    {
+      "id": "danmaku-lines",
+      "layout": "underbar",
+      "name": "弾幕",
+      "description": "名前を省いたコメントが、薄い黒の下地で画面下の5レーンを横流し。支援などのイベントはラベルと受信色で強調します。",
+      "minVersion": "4.0.0",
+      "path": "presets/danmaku-lines.json",
+      "thumbnail": "thumbnails/danmaku-lines.webp"
     }
   ]
 }
