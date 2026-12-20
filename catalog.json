@@ -619,6 +619,72 @@
       "minVersion": "4.0.0",
       "path": "presets/morning-weather.json",
       "thumbnail": "thumbnails/morning-weather.webp"
+    },
+    {
+      "id": "guild-quest-board",
+      "layout": "vertical-stack",
+      "name": "冒険者ギルドの依頼書",
+      "description": "木の掲示板に羊皮紙のカードを右側へ上積み。支援は金の特別依頼になり、枠を金色の光が巡ります。",
+      "minVersion": "4.0.0",
+      "path": "presets/guild-quest-board.json",
+      "thumbnail": "thumbnails/guild-quest-board.webp",
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "掲示板の木目",
+          "path": "assets/guild-board.svg"
+        },
+        {
+          "name": "掲示板の鋲",
+          "path": "assets/guild-pin.svg"
+        },
+        {
+          "name": "掲示板の蝋印",
+          "path": "assets/guild-seal.svg"
+        }
+      ]
+    },
+    {
+      "id": "festival-lanterns",
+      "layout": "popup",
+      "name": "縁日の提灯",
+      "description": "赤い提灯型のカードが画面中央付近に少し傾いて灯ります。支援とメンバーイベントのカードには金色の星がきらめきます。",
+      "event": "夏祭り",
+      "minVersion": "4.0.0",
+      "path": "presets/festival-lanterns.json",
+      "thumbnail": "thumbnails/festival-lanterns.webp",
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "提灯のカード背景",
+          "path": "assets/festival-lantern-card.svg"
+        }
+      ]
+    },
+    {
+      "id": "race-flag",
+      "layout": "motion",
+      "name": "チェッカーフラッグ",
+      "description": "白黒のチェッカー縁のカードが横から滑り込み、ひと息止まって反対側へ抜けます。支援カードには黄色い光が枠を巡ります。",
+      "minVersion": "4.2.0",
+      "path": "presets/race-flag.json",
+      "thumbnail": "thumbnails/race-flag.webp",
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "チェッカー縁のカード背景",
+          "path": "assets/race-flag-card.svg"
+        }
+      ]
+    },
+    {
+      "id": "strawberry-showcase",
+      "layout": "underbar",
+      "name": "苺ショートのショーケース",
+      "description": "クリームと苺ピンクの丸いカードが、画面下の2レーンを右から左へ流れます。支援時には🍓が画面に浮かびます。",
+      "minVersion": "4.0.0",
+      "path": "presets/strawberry-showcase.json",
+      "thumbnail": "thumbnails/strawberry-showcase.webp"
     }
   ]
 }

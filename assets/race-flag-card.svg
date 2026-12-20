@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 140" preserveAspectRatio="none">
+  <defs>
+    <pattern id="checks" width="20" height="20" patternUnits="userSpaceOnUse">
+      <rect width="20" height="20" fill="#f5f5f5"/>
+      <path d="M0 0h10v10H0zM10 10h10v10H10z" fill="#15171c"/>
+    </pattern>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#222734"/>
+      <stop offset="1" stop-color="#0d0f14"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="140" rx="6" fill="url(#panel)"/>
+  <rect width="24" height="140" fill="url(#checks)"/>
+  <rect x="576" width="24" height="140" fill="url(#checks)"/>
+  <path d="M25 2h550M25 138h550M25 0v140M575 0v140" stroke="#ffd400" stroke-width="2"/>
+  <rect x="1" y="1" width="598" height="138" rx="6" fill="none" stroke="#b6bbc4" stroke-width="2"/>
+</svg>

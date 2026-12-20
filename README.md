@@ -14,3 +14,5 @@ VCT Comment Builder向けの公開プリセット一覧です。
 - 「聖夜のヒイラギ枠」の角飾りは、[VCT Christmas Stage FXの生成画像](https://github.com/Umetana/vcreatortools-one/tree/main/VCT_Christmas_StageFX_V3/assets)をWebPに変換したものです。権利表記は[素材のMITライセンス](assets/LICENSE-christmas.txt)を参照してください。
 - 「ステンドグラス窓」「遊園地の入場券」「楽譜のしおり」「漫画の集中線」「紙飛行機の便り」には、各作例向けにAIを使って制作したSVG素材を同梱しています。
 - 「水墨の余白」の台紙にも、AIを使って制作したSVG素材を同梱しています。
+- 「冒険者ギルドの依頼書」「縁日の提灯」「チェッカーフラッグ」の配信表示用SVGは、各作例向けにClaudeとCodexを使用して制作した素材です。
+- 「冒険者ギルドの依頼書」「縁日の提灯」「チェッカーフラッグ」「苺ショートのショーケース」の見本画像は、正式版4.2.0のプレビューから取得しています。

@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "layout": "popup",
+  "fontSize": 26,
+  "font": {
+    "kind": "serif"
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": false
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "placement": {
+    "x": 90,
+    "y": 80,
+    "width": 1740,
+    "height": 920,
+    "scale": 1
+  },
+  "popup": {
+    "position": "anchor",
+    "x": 50,
+    "y": 52,
+    "spreadX": 45,
+    "spreadY": 40,
+    "width": 500,
+    "scale": 100,
+    "tilt": 4,
+    "seconds": 9,
+    "limit": 6
+  },
+  "messageDisplay": {
+    "mode": "wrap"
+  },
+  "cardStyle": {
+    "background": "#c8281f",
+    "opacity": 100,
+    "nameColor": "#ffe08a",
+    "messageColor": "#fff6e0",
+    "borderWidth": 0,
+    "radius": 12,
+    "paddingX": 1.8,
+    "paddingY": 0.7,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/festival-lantern-card.svg",
+    "imageFit": "stretch",
+    "imageOpacity": 100
+  },
+  "categoryColors": false,
+  "cardDecoration": {
+    "kind": "stars",
+    "target": "support-membership"
+  }
+}

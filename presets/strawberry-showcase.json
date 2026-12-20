@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "layout": "underbar",
+  "fontSize": 24,
+  "font": {
+    "kind": "google",
+    "name": "Zen Maru Gothic"
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": false
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "underbar": {
+    "textMode": "ellipsis",
+    "direction": "rtl",
+    "lanes": 2,
+    "bottom": 36,
+    "width": 620
+  },
+  "messageDisplay": {
+    "mode": "ellipsis"
+  },
+  "cardStyle": {
+    "background": "#fff4ea",
+    "opacity": 96,
+    "gradient": "linear",
+    "gradientColor": "#ffd9e2",
+    "gradientAngle": 100,
+    "nameColor": "#c2335a",
+    "messageColor": "#5a2f33",
+    "borderColor": "#e0668a",
+    "borderWidth": 2,
+    "borderOpacity": 85,
+    "radius": 26
+  },
+  "categoryColors": true,
+  "categoryPalette": {
+    "membership": {
+      "background": "#e5f6e8",
+      "border": "#58a873"
+    },
+    "support": {
+      "background": "#ffd1da",
+      "border": "#e0446a"
+    }
+  },
+  "rain": {
+    "enabled": true,
+    "emoji": "🍓",
+    "count": 12,
+    "motion": "float"
+  }
+}

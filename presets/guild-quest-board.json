@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "layout": "vertical-stack",
+  "fontSize": 24,
+  "font": {
+    "kind": "serif"
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": false
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "memberCommentColor": false,
+  "placement": {
+    "x": 1300,
+    "y": 106,
+    "width": 540,
+    "height": 800,
+    "scale": 1
+  },
+  "stack": {
+    "direction": "up",
+    "limit": 6,
+    "gap": 12
+  },
+  "messageDisplay": {
+    "mode": "wrap"
+  },
+  "areaStyle": {
+    "background": "#4a2f1c",
+    "opacity": 100,
+    "borderColor": "#2b190d",
+    "borderWidth": 3,
+    "borderOpacity": 100,
+    "radius": 14,
+    "paddingX": 40,
+    "paddingY": 64,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/guild-board.svg",
+    "imageFit": "stretch",
+    "imageOpacity": 100,
+    "topLeftImage": "https://umetana.github.io/vct-v4-catalog/assets/guild-pin.svg",
+    "topRightImage": "https://umetana.github.io/vct-v4-catalog/assets/guild-pin.svg",
+    "bottomLeftImage": "https://umetana.github.io/vct-v4-catalog/assets/guild-pin.svg",
+    "bottomRightImage": "https://umetana.github.io/vct-v4-catalog/assets/guild-seal.svg",
+    "decorationSize": 44,
+    "decorationInset": 8
+  },
+  "cardStyle": {
+    "background": "#efdcaa",
+    "opacity": 96,
+    "gradient": "linear",
+    "gradientColor": "#dcc28a",
+    "gradientAngle": 100,
+    "nameColor": "#7a2e1d",
+    "messageColor": "#3b2a14",
+    "borderColor": "#8a6a3a",
+    "borderWidth": 1,
+    "borderOpacity": 85,
+    "radius": 4
+  },
+  "categoryColors": true,
+  "categoryPalette": {
+    "membership": {
+      "background": "#cfe0b0",
+      "border": "#4f7d33"
+    },
+    "support": {
+      "background": "#f4d77c",
+      "border": "#b8860b"
+    }
+  },
+  "cardDecoration": {
+    "kind": "glow",
+    "target": "support"
+  },
+  "flash": {
+    "mode": "trace",
+    "colorMode": "fixed",
+    "color": "#ffe08a",
+    "duration": 3,
+    "strength": 65
+  }
+}
