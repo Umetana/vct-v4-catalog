@@ -1,5 +1,17 @@
 {
   "catalogVersion": 1,
+  "themeLabels": {
+    "japanese": "和風",
+    "nature": "自然・季節",
+    "fantasy": "ファンタジー",
+    "game": "ゲーム",
+    "digital": "デジタル",
+    "food": "食べ物・カフェ",
+    "music": "音楽・舞台",
+    "daily": "日常・文具",
+    "sports-transport": "スポーツ・乗り物",
+    "media": "放送・メディア"
+  },
   "presets": [
     {
       "id": "sakura",
@@ -8,7 +20,11 @@
       "description": "桜色のグラデーションと四隅の飾り。右側に上積みで表示。",
       "minVersion": "4.0.0-dev.2",
       "path": "presets/sakura.json",
-      "thumbnail": "thumbnails/sakura.webp"
+      "thumbnail": "thumbnails/sakura.webp",
+      "themes": [
+        "japanese",
+        "nature"
+      ]
     },
     {
       "id": "neon",
@@ -17,7 +33,10 @@
       "description": "青紫の台紙をシアンで縁取り、支援カードをマゼンタの光が巡ります。",
       "minVersion": "4.0.0-dev.4",
       "path": "presets/neon.json",
-      "thumbnail": "thumbnails/neon.webp"
+      "thumbnail": "thumbnails/neon.webp",
+      "themes": [
+        "digital"
+      ]
     },
     {
       "id": "underbar",
@@ -358,7 +377,10 @@
       "description": "文字だけの細いカードを画面下端の1レーンに表示。長文は1行で省略し、ゲーム画面に重なる高さを抑えます。",
       "minVersion": "4.0.0-dev.14",
       "path": "presets/slim-game-underbar.json",
-      "thumbnail": "thumbnails/slim-game-underbar.webp"
+      "thumbnail": "thumbnails/slim-game-underbar.webp",
+      "themes": [
+        "game"
+      ]
     },
     {
       "id": "gaming-terminal",
@@ -367,7 +389,11 @@
       "description": "暗い半透明の台紙にシアンの輪郭光。紫に光る等幅書体のカードが右側へ上積みされ、支援カードには枠を巡る光が走ります。",
       "minVersion": "4.0.0-dev.23",
       "path": "presets/gaming-terminal.json",
-      "thumbnail": "thumbnails/gaming-terminal.webp"
+      "thumbnail": "thumbnails/gaming-terminal.webp",
+      "themes": [
+        "game",
+        "digital"
+      ]
     },
     {
       "id": "rgb-spectrum",
@@ -382,6 +408,17 @@
           "name": "RGBの台紙枠",
           "path": "assets/rgb-spectrum-frame.svg"
         }
+      ],
+      "themes": [
+        "game",
+        "digital"
+      ],
+      "credits": [
+        {
+          "name": "Codex",
+          "role": "svg-code",
+          "asset": "assets/rgb-spectrum-frame.svg"
+        }
       ]
     },
     {
@@ -392,7 +429,11 @@
       "description": "紅色の台紙に白い明朝カードを右側へ上積み。門松と金の縁取りを添え、支援時は金色のきらめきが浮かびます。",
       "minVersion": "4.0.0-dev.14",
       "path": "presets/new-year-red-white.json",
-      "thumbnail": "thumbnails/new-year-red-white.webp"
+      "thumbnail": "thumbnails/new-year-red-white.webp",
+      "themes": [
+        "japanese",
+        "nature"
+      ]
     },
     {
       "id": "christmas-holly",
