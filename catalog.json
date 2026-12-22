@@ -952,6 +952,714 @@
       "minVersion": "4.0.0",
       "path": "presets/danmaku-lines.json",
       "thumbnail": "thumbnails/danmaku-lines.webp"
+    },
+    {
+      "id": "vinyl-jukebox",
+      "layout": "vertical-stack",
+      "name": "レコード店の棚札",
+      "description": "黒いジャケット風の台紙に、ゴールド縁とクリーム色のカードを上積み。支援時は枠を金色の光が巡ります。",
+      "minVersion": "4.0.0",
+      "path": "presets/vinyl-jukebox.json",
+      "thumbnail": "thumbnails/vinyl-jukebox.webp",
+      "themes": [
+        "music"
+      ],
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "レコードジャケットの台紙",
+          "path": "assets/gemini-vinyl-jukebox.webp"
+        }
+      ],
+      "credits": [
+        {
+          "name": "Gemini",
+          "role": "preset-design"
+        },
+        {
+          "name": "Gemini",
+          "role": "image-generation",
+          "asset": "assets/gemini-vinyl-jukebox.webp"
+        }
+      ]
+    },
+    {
+      "id": "bakery-price-tag",
+      "layout": "popup",
+      "name": "パン屋の値札ポップ",
+      "description": "ステッチ縁付きのクラフト紙風テクスチャを背景にした値札カードが中央付近に傾いて登場。",
+      "minVersion": "4.0.0",
+      "path": "presets/bakery-price-tag.json",
+      "thumbnail": "thumbnails/bakery-price-tag.webp",
+      "themes": [
+        "food"
+      ],
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "カード背景画像",
+          "path": "assets/gemini-bakery-price-tag-img.webp"
+        }
+      ],
+      "credits": [
+        {
+          "name": "Gemini",
+          "role": "preset-design"
+        },
+        {
+          "name": "Gemini",
+          "role": "image-generation",
+          "asset": "assets/gemini-bakery-price-tag-img.webp"
+        }
+      ]
+    },
+    {
+      "id": "scoreboard-ticker",
+      "layout": "underbar",
+      "name": "スタジアムの得点帯",
+      "description": "深緑マット質感と白枠ラインのスコアボード風画像カードが、画面下2レーンを右から左へ流れます。",
+      "minVersion": "4.0.0",
+      "path": "presets/scoreboard-ticker.json",
+      "thumbnail": "thumbnails/scoreboard-ticker.webp",
+      "themes": [
+        "sports-transport"
+      ],
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "カード背景画像",
+          "path": "assets/gemini-scoreboard-ticker-img.webp"
+        }
+      ],
+      "credits": [
+        {
+          "name": "Gemini",
+          "role": "preset-design"
+        },
+        {
+          "name": "Gemini",
+          "role": "image-generation",
+          "asset": "assets/gemini-scoreboard-ticker-img.webp"
+        }
+      ]
+    },
+    {
+      "id": "alchemy-bubble",
+      "layout": "motion",
+      "name": "錬金ポーションの泡",
+      "description": "紫からエメラルドへ溶け合う気泡テクスチャ画像を背景にした丸いカードが、下からふわりと浮上します。",
+      "minVersion": "4.2.0",
+      "path": "presets/alchemy-bubble.json",
+      "thumbnail": "thumbnails/alchemy-bubble.webp",
+      "themes": [
+        "fantasy"
+      ],
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "カード背景画像",
+          "path": "assets/gemini-alchemy-bubble-img.webp"
+        }
+      ],
+      "credits": [
+        {
+          "name": "Gemini",
+          "role": "preset-design"
+        },
+        {
+          "name": "Gemini",
+          "role": "image-generation",
+          "asset": "assets/gemini-alchemy-bubble-img.webp"
+        }
+      ]
+    },
+    {
+      "id": "origami-glide",
+      "layout": "motion",
+      "name": "折り紙のゆる降り",
+      "description": "折り鶴を添えた和紙色のカードが、左右に揺れながらゆっくり降下します。",
+      "minVersion": "4.2.0",
+      "path": "presets/origami-glide.json",
+      "thumbnail": "thumbnails/origami-glide.webp",
+      "themes": [
+        "japanese",
+        "nature"
+      ],
+      "credits": [
+        {
+          "name": "Gemini",
+          "role": "preset-design"
+        },
+        {
+          "name": "Codex",
+          "role": "svg-code",
+          "asset": "assets/codex-origami-folds.svg"
+        },
+        {
+          "name": "Codex",
+          "role": "editing"
+        }
+      ],
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "折り鶴と和紙の背景",
+          "path": "assets/codex-origami-folds.svg"
+        }
+      ]
+    },
+    {
+      "id": "grimoire-pages",
+      "layout": "vertical-stack",
+      "name": "魔導書のページ",
+      "description": "金の縁取りと魔法陣を描いた深い紫の魔導書に、古びた紙色のカードを右側へ上積み。支援カードは薄紫のページになり、紫の光が枠を巡ります。",
+      "minVersion": "4.0.0",
+      "path": "presets/grimoire-pages.json",
+      "thumbnail": "thumbnails/grimoire-pages.webp",
+      "themes": [
+        "fantasy"
+      ],
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "魔導書の表紙",
+          "path": "assets/grimoire-cover.svg"
+        },
+        {
+          "name": "四隅のルーン飾り",
+          "path": "assets/grimoire-rune.svg"
+        }
+      ],
+      "credits": [
+        {
+          "name": "Claude",
+          "role": "preset-design"
+        },
+        {
+          "name": "Claude",
+          "role": "svg-code",
+          "asset": "assets/grimoire-cover.svg"
+        },
+        {
+          "name": "Claude",
+          "role": "svg-code",
+          "asset": "assets/grimoire-rune.svg"
+        }
+      ]
+    },
+    {
+      "id": "loot-log",
+      "layout": "vertical-stack",
+      "name": "戦利品ログ",
+      "description": "拾得ログ風の細いカードを画面左下に積みます。金の菱形マークと金縁で、支援は金色、メンバーイベントは緑で見分けられます。",
+      "minVersion": "4.0.0",
+      "path": "presets/loot-log.json",
+      "thumbnail": "thumbnails/loot-log.webp",
+      "themes": [
+        "game",
+        "fantasy"
+      ],
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "拾得ログのカード背景",
+          "path": "assets/loot-card.svg"
+        }
+      ],
+      "credits": [
+        {
+          "name": "Claude",
+          "role": "preset-design"
+        },
+        {
+          "name": "Claude",
+          "role": "svg-code",
+          "asset": "assets/loot-card.svg"
+        }
+      ]
+    },
+    {
+      "id": "gold-coin-rain",
+      "layout": "motion",
+      "name": "金貨の雨",
+      "description": "金縁のカードが重みのある速さでまっすぐ降ります。支援時には光の輪が広がり、🪙が画面に浮かびます。",
+      "minVersion": "4.2.0",
+      "path": "presets/gold-coin-rain.json",
+      "thumbnail": "thumbnails/gold-coin-rain.webp",
+      "themes": [
+        "game",
+        "daily"
+      ],
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "金貨付きのカード背景",
+          "path": "assets/gold-coin-card.svg"
+        }
+      ],
+      "credits": [
+        {
+          "name": "Claude",
+          "role": "preset-design"
+        },
+        {
+          "name": "Claude",
+          "role": "svg-code",
+          "asset": "assets/gold-coin-card.svg"
+        }
+      ]
+    },
+    {
+      "id": "baseball-scoreboard",
+      "layout": "vertical-stack",
+      "name": "野球場のスコアボード",
+      "description": "深緑の板に電球の列を並べたスコアボード風。黒いカードに黄色の名前を表示し、右側へ上積みします。支援は赤いランプのカードになります。",
+      "minVersion": "4.0.0",
+      "path": "presets/baseball-scoreboard.json",
+      "thumbnail": "thumbnails/baseball-scoreboard.webp",
+      "themes": [
+        "sports-transport"
+      ],
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "スコアボードの板",
+          "path": "assets/scoreboard-board.svg"
+        }
+      ],
+      "credits": [
+        {
+          "name": "Claude",
+          "role": "preset-design"
+        },
+        {
+          "name": "Claude",
+          "role": "svg-code",
+          "asset": "assets/scoreboard-board.svg"
+        }
+      ]
+    },
+    {
+      "id": "highway-sign",
+      "layout": "underbar",
+      "name": "高速道路の案内標識",
+      "description": "緑地に白い縁と矢印を添えたカードが、画面下の2レーンを右から左へ流れます。支援カードには黄色い光が枠を巡ります。",
+      "minVersion": "4.0.0",
+      "path": "presets/highway-sign.json",
+      "thumbnail": "thumbnails/highway-sign.webp",
+      "themes": [
+        "sports-transport"
+      ],
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "案内標識のカード背景",
+          "path": "assets/highway-sign-card.svg"
+        }
+      ],
+      "credits": [
+        {
+          "name": "Claude",
+          "role": "preset-design"
+        },
+        {
+          "name": "Claude",
+          "role": "svg-code",
+          "asset": "assets/highway-sign-card.svg"
+        }
+      ]
+    },
+    {
+      "id": "piano-keys-belt",
+      "layout": "underbar",
+      "name": "ピアノ鍵盤の帯",
+      "description": "下辺に白鍵と黒鍵を並べた紙色のカードが、画面下の1レーンを流れます。音楽配信のひとことに向き、支援カードには琥珀色の光が巡ります。",
+      "minVersion": "4.0.0",
+      "path": "presets/piano-keys-belt.json",
+      "thumbnail": "thumbnails/piano-keys-belt.webp",
+      "themes": [
+        "music"
+      ],
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "鍵盤付きのカード背景",
+          "path": "assets/piano-keys-card.svg"
+        }
+      ],
+      "credits": [
+        {
+          "name": "Claude",
+          "role": "preset-design"
+        },
+        {
+          "name": "Claude",
+          "role": "svg-code",
+          "asset": "assets/piano-keys-card.svg"
+        }
+      ]
+    },
+    {
+      "id": "hp-gauge",
+      "layout": "underbar",
+      "name": "体力ゲージ",
+      "description": "下辺に黄色と赤の体力ゲージを添えた黒いカードが、画面下の2レーンを流れます。格闘ゲーム風で、支援カードには赤い光が走ります。",
+      "minVersion": "4.0.0",
+      "path": "presets/hp-gauge.json",
+      "thumbnail": "thumbnails/hp-gauge.webp",
+      "themes": [
+        "game"
+      ],
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "体力ゲージのカード背景",
+          "path": "assets/hp-gauge-card.svg"
+        }
+      ],
+      "credits": [
+        {
+          "name": "Claude",
+          "role": "preset-design"
+        },
+        {
+          "name": "Claude",
+          "role": "svg-code",
+          "asset": "assets/hp-gauge-card.svg"
+        }
+      ]
+    },
+    {
+      "id": "ema-board",
+      "layout": "popup",
+      "name": "絵馬掛け",
+      "description": "朱の紐を結んだ木の絵馬が、少し傾いて画面中央付近に掛かります。目標や願い事、受験配信の応援に向き、支援カードには朱色の光が巡ります。",
+      "minVersion": "4.0.0",
+      "path": "presets/ema-board.json",
+      "thumbnail": "thumbnails/ema-board.webp",
+      "themes": [
+        "japanese"
+      ],
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "絵馬のカード背景",
+          "path": "assets/ema-card.svg"
+        }
+      ],
+      "credits": [
+        {
+          "name": "Claude",
+          "role": "preset-design"
+        },
+        {
+          "name": "Claude",
+          "role": "svg-code",
+          "asset": "assets/ema-card.svg"
+        }
+      ]
+    },
+    {
+      "id": "sakura-petal-popup",
+      "layout": "popup",
+      "name": "桜吹雪ポップアップ",
+      "description": "濃い桜色のカードが画面中央付近に現れ、周囲に桜が舞います。",
+      "minVersion": "4.0.0",
+      "path": "presets/sakura-petal-popup.json",
+      "thumbnail": "thumbnails/sakura-petal-popup.webp",
+      "themes": [
+        "japanese",
+        "nature"
+      ],
+      "credits": [
+        {
+          "name": "Grok",
+          "role": "preset-design"
+        }
+      ]
+    },
+    {
+      "id": "circuit-slide",
+      "layout": "motion",
+      "name": "電子回路スライド",
+      "description": "シアンの配線を描いたカードが横から入り、ひと息止まって反対側へ抜けます。",
+      "minVersion": "4.2.0",
+      "path": "presets/circuit-slide.json",
+      "thumbnail": "thumbnails/circuit-slide.webp",
+      "themes": [
+        "digital"
+      ],
+      "credits": [
+        {
+          "name": "Grok",
+          "role": "preset-design"
+        },
+        {
+          "name": "Codex",
+          "role": "svg-code",
+          "asset": "assets/codex-circuit-traces.svg"
+        },
+        {
+          "name": "Codex",
+          "role": "editing"
+        }
+      ],
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "電子基板の配線",
+          "path": "assets/codex-circuit-traces.svg"
+        }
+      ]
+    },
+    {
+      "id": "wagashi-board",
+      "layout": "vertical-stack",
+      "name": "和菓子の台紙",
+      "description": "練り切りを描いた漆色の台紙に、和菓子色のカードを右側へ縦積みします。",
+      "minVersion": "4.0.0",
+      "path": "presets/wagashi-board.json",
+      "thumbnail": "thumbnails/wagashi-board.webp",
+      "themes": [
+        "food",
+        "japanese"
+      ],
+      "credits": [
+        {
+          "name": "Grok",
+          "role": "preset-design"
+        },
+        {
+          "name": "Codex",
+          "role": "svg-code",
+          "asset": "assets/codex-wagashi-board.svg"
+        },
+        {
+          "name": "Codex",
+          "role": "editing"
+        }
+      ],
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "練り切りの漆色台紙",
+          "path": "assets/codex-wagashi-board.svg"
+        }
+      ]
+    },
+    {
+      "id": "stardust-rise",
+      "layout": "motion",
+      "name": "星屑の浮上",
+      "description": "星を散らした紫のカードが、夜空を思わせる光をまとって下から浮上します。",
+      "minVersion": "4.2.0",
+      "path": "presets/stardust-rise.json",
+      "thumbnail": "thumbnails/stardust-rise.webp",
+      "themes": [
+        "fantasy"
+      ],
+      "credits": [
+        {
+          "name": "Grok",
+          "role": "preset-design"
+        },
+        {
+          "name": "Codex",
+          "role": "svg-code",
+          "asset": "assets/codex-stardust.svg"
+        },
+        {
+          "name": "Codex",
+          "role": "editing"
+        }
+      ],
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "夜空の星屑",
+          "path": "assets/codex-stardust.svg"
+        }
+      ]
+    },
+    {
+      "id": "yuki-mado",
+      "layout": "vertical-stack",
+      "name": "雪の窓辺",
+      "description": "雪窓の格子を描いた淡い台紙に、白いカードを左側へ下積み。雪が漂う冬の雑談や朗読向けです。",
+      "minVersion": "4.0.0",
+      "path": "presets/yuki-mado.json",
+      "thumbnail": "thumbnails/yuki-mado.webp",
+      "themes": [
+        "japanese",
+        "nature"
+      ],
+      "credits": [
+        {
+          "name": "Muse",
+          "role": "preset-design"
+        },
+        {
+          "name": "Codex",
+          "role": "svg-code",
+          "asset": "assets/codex-snow-window.svg"
+        },
+        {
+          "name": "Codex",
+          "role": "editing"
+        }
+      ],
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "雪窓の格子と霜",
+          "path": "assets/codex-snow-window.svg"
+        }
+      ]
+    },
+    {
+      "id": "matsuri-lantern",
+      "layout": "popup",
+      "name": "祭りのちょうちん",
+      "description": "朱色の提灯を添えた明るい紙色のカードが中央付近に現れ、支援時に金色の光が巡ります。",
+      "minVersion": "4.0.0",
+      "path": "presets/matsuri-lantern.json",
+      "thumbnail": "thumbnails/matsuri-lantern.webp",
+      "themes": [
+        "japanese",
+        "nature"
+      ],
+      "credits": [
+        {
+          "name": "Muse",
+          "role": "preset-design"
+        },
+        {
+          "name": "Codex",
+          "role": "svg-code",
+          "asset": "assets/codex-matsuri-lantern.svg"
+        },
+        {
+          "name": "Codex",
+          "role": "editing"
+        }
+      ],
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "提灯の紙と骨組み",
+          "path": "assets/codex-matsuri-lantern.svg"
+        }
+      ]
+    },
+    {
+      "id": "hotaru-river",
+      "layout": "underbar",
+      "name": "蛍の川面",
+      "description": "蛍と波紋を描いた深緑のカードが、画面下の2レーンを右から左へ流れます。",
+      "minVersion": "4.0.0",
+      "path": "presets/hotaru-river.json",
+      "thumbnail": "thumbnails/hotaru-river.webp",
+      "themes": [
+        "nature",
+        "japanese"
+      ],
+      "credits": [
+        {
+          "name": "Muse",
+          "role": "preset-design"
+        },
+        {
+          "name": "Codex",
+          "role": "svg-code",
+          "asset": "assets/codex-firefly-river.svg"
+        },
+        {
+          "name": "Codex",
+          "role": "editing"
+        }
+      ],
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "蛍と川面の波紋",
+          "path": "assets/codex-firefly-river.svg"
+        }
+      ]
+    },
+    {
+      "id": "dandelion-fluff",
+      "layout": "motion",
+      "name": "たんぽぽの綿毛",
+      "description": "綿毛を描いた生成り色のカードが、春の風に乗るように下から浮上します。",
+      "minVersion": "4.2.0",
+      "path": "presets/dandelion-fluff.json",
+      "thumbnail": "thumbnails/dandelion-fluff.webp",
+      "themes": [
+        "nature"
+      ],
+      "credits": [
+        {
+          "name": "Muse",
+          "role": "preset-design"
+        },
+        {
+          "name": "Codex",
+          "role": "svg-code",
+          "asset": "assets/codex-dandelion.svg"
+        },
+        {
+          "name": "Codex",
+          "role": "editing"
+        }
+      ],
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "たんぽぽの綿毛",
+          "path": "assets/codex-dandelion.svg"
+        }
+      ]
+    },
+    {
+      "id": "drifting-clouds",
+      "layout": "motion",
+      "name": "流れる雲",
+      "description": "青空色のカードが横から入り、ひと息止まって反対側へ抜けます。空や旅の話、のんびりした雑談向けです。",
+      "minVersion": "4.2.0",
+      "path": "presets/drifting-clouds.json",
+      "thumbnail": "thumbnails/drifting-clouds.webp",
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "雲のカード背景",
+          "path": "assets/cloud-card.svg"
+        }
+      ],
+      "themes": [
+        "nature",
+        "daily"
+      ],
+      "credits": [
+        {
+          "name": "Muse",
+          "role": "preset-design"
+        },
+        {
+          "name": "Muse",
+          "role": "svg-code",
+          "asset": "assets/cloud-card.svg"
+        },
+        {
+          "name": "Muse",
+          "role": "svg-code",
+          "asset": "assets/cloud-card.svg"
+        },
+        {
+          "name": "Codex",
+          "role": "editing",
+          "asset": "assets/cloud-card.svg"
+        }
+      ]
     }
   ]
 }

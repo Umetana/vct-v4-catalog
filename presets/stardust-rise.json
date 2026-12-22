@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "layout": "motion",
+  "fontSize": 25,
+  "font": {
+    "kind": "sans"
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": false
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "motion": {
+    "fall": "rise",
+    "x": 50,
+    "spreadX": 30,
+    "riseY": 86,
+    "riseSpreadY": 8,
+    "riseSpeed": 100
+  },
+  "cardStyle": {
+    "background": "#0c0a18",
+    "opacity": 86,
+    "gradient": "radial",
+    "gradientColor": "#201838",
+    "nameColor": "#d0c0ff",
+    "messageColor": "#f0e8ff",
+    "borderColor": "#a090e0",
+    "borderWidth": 1,
+    "borderOpacity": 70,
+    "radius": 22,
+    "frameGlow": 7,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/codex-stardust.svg",
+    "imageFit": "stretch",
+    "imageOpacity": 100
+  },
+  "cardDecoration": {
+    "kind": "glow",
+    "target": "support-membership"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "layout": "underbar",
+  "fontSize": 24,
+  "font": {
+    "kind": "sans"
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": false
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "underbar": {
+    "textMode": "ellipsis",
+    "direction": "rtl",
+    "lanes": 2,
+    "bottom": 40,
+    "width": 700
+  },
+  "messageDisplay": {
+    "mode": "ellipsis"
+  },
+  "cardStyle": {
+    "background": "#0b6b3a",
+    "opacity": 100,
+    "nameColor": "#d4f2e0",
+    "messageColor": "#ffffff",
+    "borderWidth": 0,
+    "radius": 10,
+    "paddingX": 1.8,
+    "paddingY": 0.6,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/highway-sign-card.svg",
+    "imageFit": "stretch",
+    "imageOpacity": 100
+  },
+  "categoryColors": false,
+  "cardDecoration": {
+    "kind": "glow",
+    "target": "support"
+  },
+  "flash": {
+    "mode": "trace",
+    "colorMode": "fixed",
+    "color": "#ffe27a",
+    "duration": 3,
+    "strength": 70
+  }
+}

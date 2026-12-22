@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "layout": "popup",
+  "fontSize": 26,
+  "font": {
+    "kind": "serif"
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": false
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "placement": {
+    "x": 90,
+    "y": 80,
+    "width": 1740,
+    "height": 920,
+    "scale": 1
+  },
+  "popup": {
+    "position": "anchor",
+    "x": 50,
+    "y": 50,
+    "spreadX": 26,
+    "spreadY": 24,
+    "width": 520,
+    "scale": 100,
+    "tilt": 5,
+    "seconds": 8,
+    "limit": 6
+  },
+  "messageDisplay": {
+    "mode": "wrap"
+  },
+  "cardStyle": {
+    "background": "#fdf0c8",
+    "opacity": 100,
+    "nameColor": "#8f2f1d",
+    "messageColor": "#3a2318",
+    "borderColor": "#d94f2b",
+    "borderWidth": 2,
+    "borderOpacity": 80,
+    "radius": 14,
+    "paddingX": 1.6,
+    "paddingY": 0.7,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/codex-matsuri-lantern.svg",
+    "imageFit": "stretch",
+    "imageOpacity": 100
+  },
+  "cardDecoration": {
+    "kind": "glow",
+    "target": "support"
+  },
+  "flash": {
+    "mode": "halo",
+    "colorMode": "fixed",
+    "color": "#ffb347",
+    "duration": 3,
+    "strength": 55
+  }
+}

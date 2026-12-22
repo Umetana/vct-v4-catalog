@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "layout": "popup",
+  "fontSize": 26,
+  "font": {
+    "kind": "serif"
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": false
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "placement": {
+    "x": 90,
+    "y": 80,
+    "width": 1740,
+    "height": 920,
+    "scale": 1
+  },
+  "popup": {
+    "position": "anchor",
+    "x": 50,
+    "y": 52,
+    "spreadX": 30,
+    "spreadY": 26,
+    "width": 480,
+    "scale": 100,
+    "tilt": 5,
+    "seconds": 10,
+    "limit": 6
+  },
+  "messageDisplay": {
+    "mode": "wrap"
+  },
+  "cardStyle": {
+    "background": "#6b4a2a",
+    "opacity": 100,
+    "nameColor": "#7a1f12",
+    "messageColor": "#2e1a0c",
+    "borderWidth": 0,
+    "radius": 4,
+    "paddingX": 1.8,
+    "paddingY": 0.65,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/ema-card.svg",
+    "imageFit": "stretch",
+    "imageOpacity": 100
+  },
+  "categoryColors": false,
+  "cardDecoration": {
+    "kind": "glow",
+    "target": "support"
+  },
+  "flash": {
+    "mode": "trace",
+    "colorMode": "fixed",
+    "color": "#ff5a3c",
+    "duration": 3,
+    "strength": 70
+  }
+}

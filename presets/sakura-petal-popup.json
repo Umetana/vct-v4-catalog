@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "layout": "popup",
+  "fontSize": 26,
+  "font": {
+    "kind": "serif"
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": false
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "placement": {
+    "x": 80,
+    "y": 100,
+    "width": 1700,
+    "height": 880,
+    "scale": 1
+  },
+  "popup": {
+    "position": "anchor",
+    "x": 50,
+    "y": 50,
+    "spreadX": 24,
+    "spreadY": 22,
+    "width": 500,
+    "scale": 100,
+    "tilt": 5,
+    "seconds": 8,
+    "limit": 5
+  },
+  "messageDisplay": {
+    "mode": "wrap"
+  },
+  "cardStyle": {
+    "background": "#1a0a14",
+    "opacity": 90,
+    "gradient": "radial",
+    "gradientColor": "#4a1a30",
+    "nameColor": "#ffd6e8",
+    "messageColor": "#fff0f5",
+    "borderColor": "#ff9ec8",
+    "borderWidth": 1,
+    "borderOpacity": 75,
+    "radius": 14,
+    "paddingX": 1.5,
+    "paddingY": 0.65,
+    "frameGlow": 5
+  },
+  "rain": {
+    "enabled": true,
+    "emoji": "🌸",
+    "count": 16,
+    "motion": "float"
+  },
+  "cardDecoration": {
+    "kind": "glow",
+    "target": "support"
+  }
+}

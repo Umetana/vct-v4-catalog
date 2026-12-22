@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "layout": "underbar",
+  "fontSize": 24,
+  "underbar": {
+    "textMode": "ellipsis",
+    "direction": "rtl",
+    "lanes": 2,
+    "bottom": 28,
+    "width": 760
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": true
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "cardStyle": {
+    "background": "#0b2e25",
+    "opacity": 70,
+    "nameColor": "#d8f7c5",
+    "messageColor": "#f2fff0",
+    "borderColor": "#8fd6a0",
+    "borderWidth": 1,
+    "borderOpacity": 35,
+    "radius": 10,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/codex-firefly-river.svg",
+    "imageFit": "stretch",
+    "imageOpacity": 100
+  },
+  "giftColor": {
+    "enabled": true,
+    "background": 35,
+    "border": 70
+  }
+}

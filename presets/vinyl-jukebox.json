@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "layout": "vertical-stack",
+  "fontSize": 24,
+  "font": {
+    "kind": "serif"
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": true
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "placement": {
+    "x": 1290,
+    "y": 140,
+    "width": 540,
+    "height": 800,
+    "scale": 1
+  },
+  "stack": {
+    "direction": "up",
+    "limit": 6,
+    "gap": 12
+  },
+  "areaStyle": {
+    "background": "#181512",
+    "opacity": 94,
+    "borderColor": "#d4af5a",
+    "borderWidth": 2,
+    "borderOpacity": 82,
+    "radius": 18,
+    "paddingX": 26,
+    "paddingY": 44,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/gemini-vinyl-jukebox.webp",
+    "imageFit": "cover",
+    "imageOpacity": 92,
+    "topLeft": "♪",
+    "bottomRight": "♫",
+    "decorationSize": 30,
+    "decorationOpacity": 85,
+    "decorationInset": 12
+  },
+  "cardStyle": {
+    "background": "#f7f1e1",
+    "opacity": 92,
+    "nameColor": "#8c5f18",
+    "messageColor": "#251f19",
+    "borderColor": "#c9a453",
+    "borderWidth": 1,
+    "borderOpacity": 75,
+    "radius": 8,
+    "paddingX": 1.0,
+    "paddingY": 0.55
+  },
+  "categoryColors": true,
+  "categoryPalette": {
+    "membership": {
+      "background": "#e4eedc",
+      "border": "#588149"
+    },
+    "support": {
+      "background": "#fae9c3",
+      "border": "#d49a1f"
+    }
+  },
+  "cardDecoration": {
+    "kind": "glow",
+    "target": "support"
+  },
+  "flash": {
+    "mode": "trace",
+    "colorMode": "fixed",
+    "color": "#ffd166",
+    "duration": 3,
+    "strength": 65
+  }
+}

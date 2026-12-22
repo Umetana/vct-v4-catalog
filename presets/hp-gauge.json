@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "layout": "underbar",
+  "fontSize": 24,
+  "font": {
+    "kind": "sans"
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": false
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "underbar": {
+    "textMode": "ellipsis",
+    "direction": "rtl",
+    "lanes": 2,
+    "bottom": 40,
+    "width": 660
+  },
+  "messageDisplay": {
+    "mode": "ellipsis"
+  },
+  "cardStyle": {
+    "background": "#12141f",
+    "opacity": 100,
+    "nameColor": "#ffe14d",
+    "messageColor": "#ffffff",
+    "borderWidth": 0,
+    "radius": 6,
+    "paddingX": 1.2,
+    "paddingY": 0.65,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/hp-gauge-card.svg",
+    "imageFit": "stretch",
+    "imageOpacity": 100
+  },
+  "categoryColors": false,
+  "cardDecoration": {
+    "kind": "glow",
+    "target": "support"
+  },
+  "flash": {
+    "mode": "trace",
+    "colorMode": "fixed",
+    "color": "#ff4d4d",
+    "duration": 3,
+    "strength": 70
+  }
+}

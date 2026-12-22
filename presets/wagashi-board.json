@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "layout": "vertical-stack",
+  "fontSize": 23,
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": true
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "placement": {
+    "x": 1320,
+    "y": 100,
+    "width": 500,
+    "height": 800,
+    "scale": 1
+  },
+  "stack": {
+    "direction": "up",
+    "limit": 6,
+    "gap": 10
+  },
+  "areaStyle": {
+    "background": "#1a120c",
+    "opacity": 95,
+    "borderColor": "#d4a574",
+    "borderWidth": 1,
+    "borderOpacity": 70,
+    "radius": 20,
+    "paddingX": 36,
+    "paddingY": 50,
+    "topLeft": "🍡",
+    "bottomRight": "🍵",
+    "decorationSize": 30,
+    "decorationOpacity": 80,
+    "decorationInset": 12,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/codex-wagashi-board.svg",
+    "imageFit": "stretch",
+    "imageOpacity": 100
+  },
+  "cardStyle": {
+    "background": "#2a1e16",
+    "opacity": 88,
+    "nameColor": "#f5e6d3",
+    "messageColor": "#fff8f0",
+    "borderColor": "#c9a882",
+    "borderWidth": 1,
+    "borderOpacity": 50,
+    "radius": 12
+  }
+}

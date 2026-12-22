@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "layout": "motion",
+  "fontSize": 26,
+  "font": {
+    "kind": "sans"
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": false
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "motion": {
+    "fall": "rise",
+    "x": 50,
+    "spreadX": 35,
+    "riseY": 86,
+    "riseSpreadY": 10,
+    "riseSpeed": 100
+  },
+  "cardStyle": {
+    "background": "#fffdf5",
+    "opacity": 90,
+    "gradient": "linear",
+    "gradientColor": "#f7ecd2",
+    "gradientAngle": 145,
+    "nameColor": "#6b5a2e",
+    "messageColor": "#3f3423",
+    "borderColor": "#d9c48a",
+    "borderWidth": 1,
+    "borderOpacity": 70,
+    "radius": 22,
+    "frameGlow": 5,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/codex-dandelion.svg",
+    "imageFit": "stretch",
+    "imageOpacity": 100
+  },
+  "cardDecoration": {
+    "kind": "glow",
+    "target": "support"
+  },
+  "flash": {
+    "mode": "halo",
+    "colorMode": "fixed",
+    "color": "#fff2b0",
+    "duration": 3,
+    "strength": 50
+  }
+}

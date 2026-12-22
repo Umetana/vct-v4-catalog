@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "layout": "vertical-stack",
+  "fontSize": 24,
+  "font": {
+    "kind": "sans"
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": false
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "memberCommentColor": false,
+  "placement": {
+    "x": 40,
+    "y": 520,
+    "width": 600,
+    "height": 500,
+    "scale": 1
+  },
+  "stack": {
+    "direction": "up",
+    "limit": 7,
+    "gap": 6
+  },
+  "messageDisplay": {
+    "mode": "ellipsis"
+  },
+  "cardStyle": {
+    "background": "#0e1424",
+    "opacity": 80,
+    "nameColor": "#ffd966",
+    "messageColor": "#f4f7ff",
+    "borderWidth": 0,
+    "radius": 4,
+    "paddingX": 1.8,
+    "paddingY": 0.5,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/loot-card.svg",
+    "imageFit": "stretch",
+    "imageOpacity": 100
+  },
+  "categoryColors": true,
+  "categoryPalette": {
+    "membership": {
+      "background": "#0f3a2a",
+      "border": "#4ee0a0"
+    },
+    "support": {
+      "background": "#3b2b08",
+      "border": "#ffd24a"
+    }
+  },
+  "cardDecoration": {
+    "kind": "glow",
+    "target": "support"
+  },
+  "flash": {
+    "mode": "trace",
+    "colorMode": "fixed",
+    "color": "#ffd24a",
+    "duration": 3,
+    "strength": 70
+  }
+}

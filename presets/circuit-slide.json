@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "layout": "motion",
+  "fontSize": 24,
+  "font": {
+    "kind": "sans"
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": false
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "motion": {
+    "fall": "slide",
+    "slideDirection": "ltr",
+    "slideX": 48,
+    "slideY": 65,
+    "slideSpreadX": 20,
+    "slideSpreadY": 18,
+    "slideHold": 2
+  },
+  "cardStyle": {
+    "background": "#0a1018",
+    "opacity": 94,
+    "gradient": "linear",
+    "gradientColor": "#102030",
+    "gradientAngle": 130,
+    "nameColor": "#80e0ff",
+    "messageColor": "#e0f8ff",
+    "borderColor": "#40c0ff",
+    "borderWidth": 1,
+    "borderOpacity": 85,
+    "radius": 8,
+    "frameGlow": 6,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/codex-circuit-traces.svg",
+    "imageFit": "stretch",
+    "imageOpacity": 100
+  },
+  "flash": {
+    "mode": "trace",
+    "colorMode": "fixed",
+    "color": "#60e0ff",
+    "duration": 2,
+    "strength": 55
+  }
+}

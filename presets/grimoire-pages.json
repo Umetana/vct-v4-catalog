@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "layout": "vertical-stack",
+  "fontSize": 24,
+  "font": {
+    "kind": "serif"
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": false
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "memberCommentColor": false,
+  "placement": {
+    "x": 1300,
+    "y": 106,
+    "width": 540,
+    "height": 800,
+    "scale": 1
+  },
+  "stack": {
+    "direction": "up",
+    "limit": 6,
+    "gap": 12
+  },
+  "messageDisplay": {
+    "mode": "wrap"
+  },
+  "areaStyle": {
+    "background": "#1c0e36",
+    "opacity": 100,
+    "borderColor": "#c9a548",
+    "borderWidth": 3,
+    "borderOpacity": 100,
+    "radius": 12,
+    "paddingX": 40,
+    "paddingY": 64,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/grimoire-cover.svg",
+    "imageFit": "stretch",
+    "imageOpacity": 100,
+    "topLeftImage": "https://umetana.github.io/vct-v4-catalog/assets/grimoire-rune.svg",
+    "topRightImage": "https://umetana.github.io/vct-v4-catalog/assets/grimoire-rune.svg",
+    "bottomLeftImage": "https://umetana.github.io/vct-v4-catalog/assets/grimoire-rune.svg",
+    "bottomRightImage": "https://umetana.github.io/vct-v4-catalog/assets/grimoire-rune.svg",
+    "decorationSize": 44,
+    "decorationInset": 8
+  },
+  "cardStyle": {
+    "background": "#efe3c8",
+    "opacity": 96,
+    "gradient": "linear",
+    "gradientColor": "#dccaa0",
+    "gradientAngle": 100,
+    "nameColor": "#5b2a96",
+    "messageColor": "#2a1840",
+    "borderColor": "#b08d3c",
+    "borderWidth": 1,
+    "borderOpacity": 90,
+    "radius": 4
+  },
+  "categoryColors": true,
+  "categoryPalette": {
+    "membership": {
+      "background": "#d6ecd0",
+      "border": "#4f8a3a"
+    },
+    "support": {
+      "background": "#e6d6ff",
+      "border": "#8a4fe0"
+    }
+  },
+  "cardDecoration": {
+    "kind": "glow",
+    "target": "support"
+  },
+  "flash": {
+    "mode": "trace",
+    "colorMode": "fixed",
+    "color": "#b388ff",
+    "duration": 3,
+    "strength": 70
+  }
+}

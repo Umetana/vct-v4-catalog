@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "layout": "vertical-stack",
+  "fontSize": 24,
+  "underbar": {
+    "textMode": "ellipsis"
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": true
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "memberCommentColor": false,
+  "placement": {
+    "x": 100,
+    "y": 106,
+    "width": 520,
+    "height": 800,
+    "scale": 1
+  },
+  "stack": {
+    "direction": "down",
+    "limit": 6,
+    "gap": 12
+  },
+  "areaStyle": {
+    "background": "#eef4fb",
+    "opacity": 94,
+    "gradient": "linear",
+    "gradientColor": "#cfe3f5",
+    "gradientAngle": 145,
+    "borderColor": "#ffffff",
+    "borderWidth": 2,
+    "borderOpacity": 90,
+    "radius": 24,
+    "paddingX": 36,
+    "paddingY": 48,
+    "topLeft": "❄",
+    "bottomRight": "❄",
+    "decorationSize": 30,
+    "decorationOpacity": 85,
+    "decorationInset": 10,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/codex-snow-window.svg",
+    "imageFit": "stretch",
+    "imageOpacity": 100
+  },
+  "cardStyle": {
+    "background": "#ffffff",
+    "opacity": 88,
+    "borderColor": "#9db8d6",
+    "borderWidth": 1,
+    "borderOpacity": 60,
+    "radius": 12,
+    "nameColor": "#2c4a6b",
+    "messageColor": "#22384e"
+  },
+  "rain": {
+    "enabled": true,
+    "emoji": "❄",
+    "count": 10,
+    "motion": "float"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "layout": "motion",
+  "fontSize": 24,
+  "font": {
+    "kind": "serif"
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": false
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "motion": {
+    "fall": "sway",
+    "x": 50,
+    "y": -60,
+    "spreadX": 36,
+    "spreadY": 160,
+    "speed": 95
+  },
+  "cardStyle": {
+    "background": "#f6efe0",
+    "opacity": 94,
+    "nameColor": "#b23a2f",
+    "messageColor": "#273345",
+    "borderColor": "#3b5978",
+    "borderWidth": 2,
+    "borderOpacity": 78,
+    "radius": 4,
+    "paddingX": 1.1,
+    "paddingY": 0.55,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/codex-origami-folds.svg",
+    "imageFit": "stretch",
+    "imageOpacity": 100
+  },
+  "categoryColors": true,
+  "categoryPalette": {
+    "membership": {
+      "background": "#e4ebe8",
+      "border": "#3f6a5c"
+    },
+    "support": {
+      "background": "#f7e3d4",
+      "border": "#c44536"
+    }
+  },
+  "cardDecoration": {
+    "kind": "stars",
+    "target": "support"
+  }
+}

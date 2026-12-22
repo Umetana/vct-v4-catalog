@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "layout": "motion",
+  "fontSize": 26,
+  "font": {
+    "kind": "sans"
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": false
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "motion": {
+    "fall": "straight",
+    "x": 50,
+    "y": -70,
+    "spreadX": 45,
+    "spreadY": 180,
+    "speed": 230
+  },
+  "cardStyle": {
+    "background": "#2a1d05",
+    "opacity": 100,
+    "nameColor": "#ffd978",
+    "messageColor": "#fff7dc",
+    "borderWidth": 0,
+    "radius": 30,
+    "paddingX": 1.5,
+    "paddingY": 0.6,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/gold-coin-card.svg",
+    "imageFit": "stretch",
+    "imageOpacity": 100
+  },
+  "categoryColors": false,
+  "cardDecoration": {
+    "kind": "glow",
+    "target": "support"
+  },
+  "flash": {
+    "mode": "halo",
+    "colorMode": "fixed",
+    "color": "#ffd24a",
+    "duration": 3,
+    "strength": 70
+  },
+  "rain": {
+    "enabled": true,
+    "emoji": "🪙",
+    "count": 14,
+    "motion": "float"
+  }
+}
