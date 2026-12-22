@@ -1747,6 +1747,164 @@
           "role": "preset-design"
         }
       ]
+    },
+    {
+      "id": "onsen-ryokan",
+      "layout": "vertical-stack",
+      "name": "温泉宿の帳場",
+      "description": "木目と湯印を描いた帳場の台紙に、生成り色のカードを左側へ上積み。旅の話や静かな雑談向けです。",
+      "minVersion": "4.0.0",
+      "path": "presets/onsen-ryokan.json",
+      "thumbnail": "thumbnails/onsen-ryokan.webp",
+      "themes": [
+        "japanese",
+        "daily"
+      ],
+      "credits": [
+        {
+          "name": "Muse",
+          "role": "preset-design"
+        },
+        {
+          "name": "Codex",
+          "role": "svg-code",
+          "asset": "assets/codex-onsen-wood.svg"
+        }
+      ],
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "木目と湯印の帳場",
+          "path": "assets/codex-onsen-wood.svg"
+        }
+      ]
+    },
+    {
+      "id": "ramen-yatai",
+      "layout": "underbar",
+      "name": "深夜のラーメン屋台",
+      "description": "湯気の立つ丼と赤い暖簾を添えた濃茶のカードが、画面下の2レーンを流れます。夜食や料理の話向けです。",
+      "minVersion": "4.0.0",
+      "path": "presets/ramen-yatai.json",
+      "thumbnail": "thumbnails/ramen-yatai.webp",
+      "themes": [
+        "food",
+        "daily"
+      ],
+      "credits": [
+        {
+          "name": "Muse",
+          "role": "preset-design"
+        },
+        {
+          "name": "Codex",
+          "role": "svg-code",
+          "asset": "assets/codex-ramen-yatai.svg"
+        }
+      ],
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "屋台の暖簾と湯気の立つ丼",
+          "path": "assets/codex-ramen-yatai.svg"
+        }
+      ]
+    },
+    {
+      "id": "soap-bubbles",
+      "layout": "motion",
+      "name": "しゃぼん玉",
+      "description": "虹色の泡を描いた淡い水色のカードが、しゃぼん玉のように下からふわりと浮上します。",
+      "minVersion": "4.2.0",
+      "path": "presets/soap-bubbles.json",
+      "thumbnail": "thumbnails/soap-bubbles.webp",
+      "themes": [
+        "nature",
+        "daily"
+      ],
+      "credits": [
+        {
+          "name": "Muse",
+          "role": "preset-design"
+        },
+        {
+          "name": "Codex",
+          "role": "svg-code",
+          "asset": "assets/codex-soap-bubbles.svg"
+        }
+      ],
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "虹色のしゃぼん玉",
+          "path": "assets/codex-soap-bubbles.svg"
+        }
+      ]
+    },
+    {
+      "id": "train-window",
+      "layout": "motion",
+      "name": "電車の窓",
+      "description": "車窓の景色を描いたカードが横から入り、ひと息止まって反対側へ抜けます。旅や風景の話向けです。",
+      "minVersion": "4.2.0",
+      "path": "presets/train-window.json",
+      "thumbnail": "thumbnails/train-window.webp",
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "電車の窓のカード背景",
+          "path": "assets/train-window.svg"
+        }
+      ],
+      "themes": [
+        "sports-transport"
+      ],
+      "credits": [
+        {
+          "name": "Muse",
+          "role": "preset-design"
+        },
+        {
+          "name": "Muse",
+          "role": "svg-code",
+          "asset": "assets/train-window.svg"
+        },
+        {
+          "name": "Codex",
+          "role": "editing",
+          "asset": "assets/train-window.svg"
+        }
+      ]
+    },
+    {
+      "id": "spell-book",
+      "layout": "popup",
+      "name": "魔法の呪文帳",
+      "description": "金縁の呪文帳を添えた深紫のカードが中央付近に現れます。ファンタジーやゲームの話向けです。",
+      "minVersion": "4.0.0",
+      "path": "presets/spell-book.json",
+      "thumbnail": "thumbnails/spell-book.webp",
+      "themes": [
+        "fantasy"
+      ],
+      "credits": [
+        {
+          "name": "Muse",
+          "role": "preset-design"
+        },
+        {
+          "name": "Codex",
+          "role": "svg-code",
+          "asset": "assets/codex-spell-book.svg"
+        }
+      ],
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "金縁の開いた呪文帳",
+          "path": "assets/codex-spell-book.svg"
+        }
+      ]
     }
   ]
 }

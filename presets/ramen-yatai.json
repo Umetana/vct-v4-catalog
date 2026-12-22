@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "layout": "underbar",
+  "fontSize": 24,
+  "underbar": {
+    "textMode": "ellipsis",
+    "direction": "rtl",
+    "lanes": 2,
+    "bottom": 28,
+    "width": 760
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": true
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "cardStyle": {
+    "background": "#2b1a12",
+    "opacity": 75,
+    "nameColor": "#ffd9a0",
+    "messageColor": "#fff3e0",
+    "borderColor": "#e07840",
+    "borderWidth": 1,
+    "borderOpacity": 50,
+    "radius": 10,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/codex-ramen-yatai.svg",
+    "imageFit": "stretch",
+    "imageOpacity": 100
+  },
+  "giftColor": {
+    "enabled": true,
+    "background": 35,
+    "border": 70
+  }
+}

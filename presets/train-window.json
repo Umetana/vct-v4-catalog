@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "layout": "motion",
+  "fontSize": 27,
+  "font": {
+    "kind": "serif"
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": false
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "motion": {
+    "fall": "slide",
+    "slideDirection": "ltr",
+    "slideX": 50,
+    "slideY": 62,
+    "slideSpreadX": 20,
+    "slideSpreadY": 20,
+    "slideHold": 2.0
+  },
+  "cardStyle": {
+    "background": "#eef4f8",
+    "opacity": 100,
+    "nameColor": "#2e5a7a",
+    "messageColor": "#22384e",
+    "borderWidth": 0,
+    "radius": 10,
+    "paddingX": 1.4,
+    "paddingY": 0.6,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/train-window.svg",
+    "imageFit": "stretch",
+    "imageOpacity": 100
+  }
+}
