@@ -29,18 +29,18 @@
   },
   "cardStyle": {
     "background": "#f6efe0",
-    "opacity": 94,
+    "opacity": 95,
     "nameColor": "#b23a2f",
     "messageColor": "#273345",
     "borderColor": "#3b5978",
-    "borderWidth": 2,
-    "borderOpacity": 78,
+    "borderWidth": 1,
+    "borderOpacity": 72,
     "radius": 4,
     "paddingX": 1.1,
     "paddingY": 0.55,
-    "image": "https://umetana.github.io/vct-v4-catalog/assets/codex-origami-folds.svg",
-    "imageFit": "stretch",
-    "imageOpacity": 100
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/gemini-origami-glide.webp",
+    "imageFit": "cover",
+    "imageOpacity": 95
   },
   "categoryColors": true,
   "categoryPalette": {

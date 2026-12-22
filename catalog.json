@@ -956,7 +956,7 @@
     {
       "id": "vinyl-jukebox",
       "layout": "vertical-stack",
-      "name": "レコード店の棚札",
+      "name": "レコード店の棚札（画像素材版）",
       "description": "黒いジャケット風の台紙に、ゴールド縁とクリーム色のカードを上積み。支援時は枠を金色の光が巡ります。",
       "minVersion": "4.0.0",
       "path": "presets/vinyl-jukebox.json",
@@ -986,7 +986,7 @@
     {
       "id": "bakery-price-tag",
       "layout": "popup",
-      "name": "パン屋の値札ポップ",
+      "name": "パン屋の値札ポップ（画像素材版）",
       "description": "ステッチ縁付きのクラフト紙風テクスチャを背景にした値札カードが中央付近に傾いて登場。",
       "minVersion": "4.0.0",
       "path": "presets/bakery-price-tag.json",
@@ -1016,7 +1016,7 @@
     {
       "id": "scoreboard-ticker",
       "layout": "underbar",
-      "name": "スタジアムの得点帯",
+      "name": "スタジアムの得点帯（画像素材版）",
       "description": "深緑マット質感と白枠ラインのスコアボード風画像カードが、画面下2レーンを右から左へ流れます。",
       "minVersion": "4.0.0",
       "path": "presets/scoreboard-ticker.json",
@@ -1046,7 +1046,7 @@
     {
       "id": "alchemy-bubble",
       "layout": "motion",
-      "name": "錬金ポーションの泡",
+      "name": "錬金ポーションの泡（画像素材版）",
       "description": "紫からエメラルドへ溶け合う気泡テクスチャ画像を背景にした丸いカードが、下からふわりと浮上します。",
       "minVersion": "4.2.0",
       "path": "presets/alchemy-bubble.json",
@@ -1076,8 +1076,8 @@
     {
       "id": "origami-glide",
       "layout": "motion",
-      "name": "折り紙のゆる降り",
-      "description": "折り鶴を添えた和紙色のカードが、左右に揺れながらゆっくり降下します。",
+      "name": "折り紙のゆる降り（画像素材版）",
+      "description": "四隅に藍と朱の幾何学飾りを添えた和紙テクスチャ画像カードが、左右に揺れながら降下します。",
       "minVersion": "4.2.0",
       "path": "presets/origami-glide.json",
       "thumbnail": "thumbnails/origami-glide.webp",
@@ -1085,26 +1085,22 @@
         "japanese",
         "nature"
       ],
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "カード背景画像",
+          "path": "assets/gemini-origami-glide.webp"
+        }
+      ],
       "credits": [
         {
           "name": "Gemini",
           "role": "preset-design"
         },
         {
-          "name": "Codex",
-          "role": "svg-code",
-          "asset": "assets/codex-origami-folds.svg"
-        },
-        {
-          "name": "Codex",
-          "role": "editing"
-        }
-      ],
-      "aiAssets": true,
-      "assets": [
-        {
-          "name": "折り鶴と和紙の背景",
-          "path": "assets/codex-origami-folds.svg"
+          "name": "Gemini",
+          "role": "image-generation",
+          "asset": "assets/gemini-origami-glide.webp"
         }
       ]
     },
@@ -1658,6 +1654,97 @@
           "name": "Codex",
           "role": "editing",
           "asset": "assets/cloud-card.svg"
+        }
+      ]
+    },
+    {
+      "id": "vinyl-jukebox-plain",
+      "layout": "vertical-stack",
+      "name": "レコード店の棚札（設定のみ版）",
+      "description": "黒いジャケット風の台紙に、ゴールド縁とクリーム色のカードを上積み。支援時は枠を金色の光が巡ります。",
+      "minVersion": "4.0.0",
+      "path": "presets/vinyl-jukebox-plain.json",
+      "thumbnail": "thumbnails/vinyl-jukebox-plain.webp",
+      "themes": [
+        "music"
+      ],
+      "credits": [
+        {
+          "name": "Gemini",
+          "role": "preset-design"
+        }
+      ]
+    },
+    {
+      "id": "bakery-price-tag-plain",
+      "layout": "popup",
+      "name": "パン屋の値札ポップ（設定のみ版）",
+      "description": "クラフト紙色の値札カードが少し傾いて中央付近に登場。おやつや料理、まったり雑談向けの折り返し表示。",
+      "minVersion": "4.0.0",
+      "path": "presets/bakery-price-tag-plain.json",
+      "thumbnail": "thumbnails/bakery-price-tag-plain.webp",
+      "themes": [
+        "food"
+      ],
+      "credits": [
+        {
+          "name": "Gemini",
+          "role": "preset-design"
+        }
+      ]
+    },
+    {
+      "id": "scoreboard-ticker-plain",
+      "layout": "underbar",
+      "name": "スタジアムの得点帯（設定のみ版）",
+      "description": "深緑地に白枠と黄色い名前のスコアボード風カードが、画面下2レーンを右から左へ流れます。",
+      "minVersion": "4.0.0",
+      "path": "presets/scoreboard-ticker-plain.json",
+      "thumbnail": "thumbnails/scoreboard-ticker-plain.webp",
+      "themes": [
+        "sports-transport"
+      ],
+      "credits": [
+        {
+          "name": "Gemini",
+          "role": "preset-design"
+        }
+      ]
+    },
+    {
+      "id": "alchemy-bubble-plain",
+      "layout": "motion",
+      "name": "錬金ポーションの泡（設定のみ版）",
+      "description": "紫からエメラルドへ溶け合う丸いカードが、フラスコの泡のように下からふわりと浮上します。",
+      "minVersion": "4.2.0",
+      "path": "presets/alchemy-bubble-plain.json",
+      "thumbnail": "thumbnails/alchemy-bubble-plain.webp",
+      "themes": [
+        "fantasy"
+      ],
+      "credits": [
+        {
+          "name": "Gemini",
+          "role": "preset-design"
+        }
+      ]
+    },
+    {
+      "id": "origami-glide-plain",
+      "layout": "motion",
+      "name": "折り紙のゆる降り（設定のみ版）",
+      "description": "生成りに朱と藍を添えた和紙風カードが、左右に揺れながらゆっくり降下します。",
+      "minVersion": "4.2.0",
+      "path": "presets/origami-glide-plain.json",
+      "thumbnail": "thumbnails/origami-glide-plain.webp",
+      "themes": [
+        "japanese",
+        "nature"
+      ],
+      "credits": [
+        {
+          "name": "Gemini",
+          "role": "preset-design"
         }
       ]
     }

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "layout": "motion",
+  "fontSize": 25,
+  "font": {
+    "kind": "sans"
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": false
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "motion": {
+    "fall": "rise",
+    "x": 50,
+    "spreadX": 35,
+    "riseY": 86,
+    "riseSpreadY": 8,
+    "riseSpeed": 100
+  },
+  "cardStyle": {
+    "background": "#28194a",
+    "opacity": 88,
+    "gradient": "linear",
+    "gradientColor": "#144f4c",
+    "gradientAngle": 140,
+    "nameColor": "#9bf6da",
+    "messageColor": "#f4f2ff",
+    "borderColor": "#9ef0d0",
+    "borderWidth": 1,
+    "borderOpacity": 85,
+    "radius": 24,
+    "frameGlow": 5,
+    "paddingX": 1.15,
+    "paddingY": 0.6
+  },
+  "cardDecoration": {
+    "kind": "glow",
+    "target": "support"
+  },
+  "flash": {
+    "mode": "halo",
+    "colorMode": "fixed",
+    "color": "#a8ffdf",
+    "duration": 3,
+    "strength": 60
+  }
+}
