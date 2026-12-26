@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "layout": "popup",
+  "fontSize": 24,
+  "cardStyle": {
+    "background": "#f7f3e8",
+    "borderColor": "#a8987e",
+    "borderWidth": 1,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/gemini-recipe-index.webp",
+    "imageRotation": "0",
+    "insetTop": 10,
+    "insetBottom": 10,
+    "insetLeft": 10,
+    "insetRight": 10,
+    "nameColor": "#343029",
+    "messageColor": "#343029",
+    "radius": 8
+  },
+  "components": [
+    {
+      "enabled": true,
+      "id": "avatar"
+    },
+    {
+      "enabled": true,
+      "id": "name"
+    },
+    {
+      "enabled": true,
+      "id": "message"
+    }
+  ],
+  "popup": {
+    "position": "anchor",
+    "x": 50,
+    "y": 48,
+    "spreadX": 24,
+    "spreadY": 22,
+    "width": 520,
+    "scale": 100,
+    "tilt": 2,
+    "seconds": 9,
+    "limit": 5
+  },
+  "placement": {
+    "x": 60,
+    "y": 50,
+    "width": 1800,
+    "height": 980,
+    "scale": 1
+  }
+}

@@ -1905,6 +1905,408 @@
           "path": "assets/codex-spell-book.svg"
         }
       ]
+    },
+    {
+      "id": "omikuji-slip",
+      "layout": "popup",
+      "name": "御神籤の縦札",
+      "description": "朱の縁取りがある和紙の御神籤が縦書きで現れます。お正月や運試しの雑談向けです。",
+      "minVersion": "4.3.0",
+      "path": "presets/omikuji-slip.json",
+      "thumbnail": "thumbnails/omikuji-slip.webp",
+      "themes": [
+        "japanese"
+      ],
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "御神籤の和紙",
+          "path": "assets/gemini-omikuji-slip.webp"
+        }
+      ],
+      "credits": [
+        {
+          "name": "Gemini",
+          "role": "preset-design"
+        },
+        {
+          "name": "Gemini",
+          "role": "image-generation",
+          "asset": "assets/gemini-omikuji-slip.webp"
+        },
+        {
+          "name": "Codex",
+          "role": "editing"
+        }
+      ]
+    },
+    {
+      "id": "cipher-scroll",
+      "layout": "motion",
+      "name": "暗号解読の巻物",
+      "description": "暗い青緑の解読カードが下から浮上し、縦書きの本文を順に表示します。",
+      "minVersion": "4.3.0",
+      "path": "presets/cipher-scroll.json",
+      "thumbnail": "thumbnails/cipher-scroll.webp",
+      "themes": [
+        "digital",
+        "game"
+      ],
+      "credits": [
+        {
+          "name": "Gemini",
+          "role": "preset-design"
+        },
+        {
+          "name": "Codex",
+          "role": "editing"
+        }
+      ]
+    },
+    {
+      "id": "compass-log",
+      "layout": "vertical-stack",
+      "name": "航海の羅針盤ログ",
+      "description": "古い海図を敷いた左側の欄に航海ログを積みます。旅や乗り物の話向けです。",
+      "minVersion": "4.3.0",
+      "path": "presets/compass-log.json",
+      "thumbnail": "thumbnails/compass-log.webp",
+      "themes": [
+        "sports-transport"
+      ],
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "古い海図",
+          "path": "assets/gemini-compass-log.webp"
+        }
+      ],
+      "credits": [
+        {
+          "name": "Gemini",
+          "role": "preset-design"
+        },
+        {
+          "name": "Gemini",
+          "role": "image-generation",
+          "asset": "assets/gemini-compass-log.webp"
+        },
+        {
+          "name": "Codex",
+          "role": "editing"
+        }
+      ]
+    },
+    {
+      "id": "recipe-index",
+      "layout": "popup",
+      "name": "レシピ索引カード",
+      "description": "淡い横長のレシピカードが現れます。料理の手順や食べ物の話向けです。",
+      "minVersion": "4.3.0",
+      "path": "presets/recipe-index.json",
+      "thumbnail": "thumbnails/recipe-index.webp",
+      "themes": [
+        "food"
+      ],
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "レシピカードの紙",
+          "path": "assets/gemini-recipe-index.webp"
+        }
+      ],
+      "credits": [
+        {
+          "name": "Gemini",
+          "role": "preset-design"
+        },
+        {
+          "name": "Gemini",
+          "role": "image-generation",
+          "asset": "assets/gemini-recipe-index.webp"
+        },
+        {
+          "name": "Codex",
+          "role": "editing"
+        }
+      ]
+    },
+    {
+      "id": "stage-cue-sheet",
+      "layout": "motion",
+      "name": "舞台の進行台本",
+      "description": "舞台袖から進行台本のような縦書きカードが入り、中央付近で一息置きます。",
+      "minVersion": "4.3.0",
+      "path": "presets/stage-cue-sheet.json",
+      "thumbnail": "thumbnails/stage-cue-sheet.webp",
+      "themes": [
+        "music"
+      ],
+      "credits": [
+        {
+          "name": "Gemini",
+          "role": "preset-design"
+        },
+        {
+          "name": "Codex",
+          "role": "editing"
+        }
+      ]
+    },
+    {
+      "id": "tanka-rise",
+      "layout": "motion",
+      "name": "短歌の浮上",
+      "description": "藍色の短歌カードが下から浮上し、縦書きの文字を進行方向に合わせて表示します。",
+      "minVersion": "4.3.0",
+      "path": "presets/tanka-rise.json",
+      "thumbnail": "thumbnails/tanka-rise.webp",
+      "themes": [
+        "japanese",
+        "nature"
+      ],
+      "credits": [
+        {
+          "name": "Grok",
+          "role": "preset-design"
+        },
+        {
+          "name": "Codex",
+          "role": "editing"
+        }
+      ]
+    },
+    {
+      "id": "poem-fade",
+      "layout": "motion",
+      "name": "詩のフェード",
+      "description": "淡い青灰色の縦書き詩が浮上し、文字送りの後にゆっくり消えます。",
+      "minVersion": "4.3.0",
+      "path": "presets/poem-fade.json",
+      "thumbnail": "thumbnails/poem-fade.webp",
+      "themes": [
+        "fantasy",
+        "nature"
+      ],
+      "credits": [
+        {
+          "name": "Grok",
+          "role": "preset-design"
+        },
+        {
+          "name": "Codex",
+          "role": "editing"
+        }
+      ]
+    },
+    {
+      "id": "noren-sign",
+      "layout": "popup",
+      "name": "のれん風看板",
+      "description": "濃い墨色と金色の縁取りの看板が現れ、縦書きの文字を順に表示します。",
+      "minVersion": "4.3.0",
+      "path": "presets/noren-sign.json",
+      "thumbnail": "thumbnails/noren-sign.webp",
+      "themes": [
+        "japanese",
+        "daily"
+      ],
+      "credits": [
+        {
+          "name": "Grok",
+          "role": "preset-design"
+        },
+        {
+          "name": "Codex",
+          "role": "editing"
+        }
+      ]
+    },
+    {
+      "id": "letter-popup",
+      "layout": "popup",
+      "name": "便箋の手紙",
+      "description": "淡い便箋の質感を背景に、縦書きの手紙が現れます。",
+      "minVersion": "4.3.0",
+      "path": "presets/letter-popup.json",
+      "thumbnail": "thumbnails/letter-popup.webp",
+      "themes": [
+        "daily",
+        "japanese"
+      ],
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "便箋の紙",
+          "path": "assets/grok-stationery-paper.webp"
+        }
+      ],
+      "credits": [
+        {
+          "name": "Grok",
+          "role": "preset-design"
+        },
+        {
+          "name": "Grok",
+          "role": "image-generation",
+          "asset": "assets/grok-stationery-paper.webp"
+        },
+        {
+          "name": "Codex",
+          "role": "editing"
+        }
+      ]
+    },
+    {
+      "id": "sumi-fall",
+      "layout": "motion",
+      "name": "墨流し落下",
+      "description": "墨のにじみを背景にした縦書きカードが斜めに降ります。",
+      "minVersion": "4.3.0",
+      "path": "presets/sumi-fall.json",
+      "thumbnail": "thumbnails/sumi-fall.webp",
+      "themes": [
+        "japanese",
+        "fantasy"
+      ],
+      "aiAssets": true,
+      "assets": [
+        {
+          "name": "墨のにじみ",
+          "path": "assets/grok-sumi-texture.webp"
+        }
+      ],
+      "credits": [
+        {
+          "name": "Grok",
+          "role": "preset-design"
+        },
+        {
+          "name": "Grok",
+          "role": "image-generation",
+          "asset": "assets/grok-sumi-texture.webp"
+        },
+        {
+          "name": "Codex",
+          "role": "editing"
+        }
+      ]
+    },
+    {
+      "id": "tanzaku-negai",
+      "layout": "popup",
+      "name": "七夕の短冊",
+      "description": "星空を思わせる藍色の短冊が縦書きで現れます。七夕の願いごとの話向けです。",
+      "minVersion": "4.3.0",
+      "path": "presets/tanzaku-negai.json",
+      "thumbnail": "thumbnails/tanzaku-negai.webp",
+      "themes": [
+        "japanese",
+        "daily"
+      ],
+      "event": "七夕",
+      "credits": [
+        {
+          "name": "Muse",
+          "role": "preset-design"
+        },
+        {
+          "name": "Codex",
+          "role": "editing"
+        }
+      ]
+    },
+    {
+      "id": "haiku-mado",
+      "layout": "motion",
+      "name": "俳句の窓",
+      "description": "淡い若草色の俳句の窓が右から滑り込み、縦書きの文字を順に表示します。",
+      "minVersion": "4.3.0",
+      "path": "presets/haiku-mado.json",
+      "thumbnail": "thumbnails/haiku-mado.webp",
+      "themes": [
+        "nature",
+        "japanese"
+      ],
+      "credits": [
+        {
+          "name": "Muse",
+          "role": "preset-design"
+        },
+        {
+          "name": "Codex",
+          "role": "editing"
+        }
+      ]
+    },
+    {
+      "id": "washi-nikki",
+      "layout": "popup",
+      "name": "和紙の日記",
+      "description": "和紙色の日記カードに、横書きの名前と縦書きの本文を分けて表示します。",
+      "minVersion": "4.3.0",
+      "path": "presets/washi-nikki.json",
+      "thumbnail": "thumbnails/washi-nikki.webp",
+      "themes": [
+        "japanese",
+        "daily"
+      ],
+      "credits": [
+        {
+          "name": "Muse",
+          "role": "preset-design"
+        },
+        {
+          "name": "Codex",
+          "role": "editing"
+        }
+      ]
+    },
+    {
+      "id": "chashitsu-tea",
+      "layout": "motion",
+      "name": "茶室のひととき",
+      "description": "茶室を思わせる抹茶色の縦書きカードが、上から静かに降ります。",
+      "minVersion": "4.3.0",
+      "path": "presets/chashitsu-tea.json",
+      "thumbnail": "thumbnails/chashitsu-tea.webp",
+      "themes": [
+        "japanese",
+        "daily"
+      ],
+      "credits": [
+        {
+          "name": "Muse",
+          "role": "preset-design"
+        },
+        {
+          "name": "Codex",
+          "role": "editing"
+        }
+      ]
+    },
+    {
+      "id": "furin-oto",
+      "layout": "motion",
+      "name": "風鈴の音",
+      "description": "涼しげな水色の縦書きカードが左右に揺れながら降ります。夏の雑談向けです。",
+      "minVersion": "4.3.0",
+      "path": "presets/furin-oto.json",
+      "thumbnail": "thumbnails/furin-oto.webp",
+      "themes": [
+        "nature",
+        "japanese"
+      ],
+      "credits": [
+        {
+          "name": "Muse",
+          "role": "preset-design"
+        },
+        {
+          "name": "Codex",
+          "role": "editing"
+        }
+      ]
     }
   ]
 }

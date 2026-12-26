@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "layout": "motion",
+  "fontSize": 27,
+  "font": {
+    "kind": "serif"
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": false
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "motion": {
+    "writing": "vertical",
+    "verticalOrientation": "mixed",
+    "verticalHeight": 300,
+    "verticalLayout": "body",
+    "verticalWidth": "auto",
+    "fall": "meteor",
+    "fallAngle": 18,
+    "cardAngle": 3,
+    "x": 45,
+    "y": -40,
+    "spreadX": 30,
+    "spreadY": 20,
+    "speed": 180,
+    "typingDirection": "travel",
+    "typingOverflow": "ellipsis"
+  },
+  "cardStyle": {
+    "background": "#f5f0e8",
+    "opacity": 93,
+    "nameColor": "#3a2a20",
+    "messageColor": "#1a1410",
+    "borderColor": "#a09080",
+    "borderWidth": 1,
+    "borderOpacity": 55,
+    "radius": 4,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/grok-sumi-texture.webp",
+    "imageFit": "cover",
+    "imageOpacity": 65,
+    "imageRotation": "0"
+  },
+  "messageTyping": true
+}

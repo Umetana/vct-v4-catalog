@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "layout": "popup",
+  "fontSize": 24,
+  "font": {
+    "kind": "serif"
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": true
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "placement": {
+    "x": 80,
+    "y": 60,
+    "width": 1700,
+    "height": 940,
+    "scale": 1
+  },
+  "popup": {
+    "writing": "vertical",
+    "verticalOrientation": "mixed",
+    "verticalHeight": 340,
+    "verticalLayout": "columns",
+    "verticalWidth": "auto",
+    "position": "anchor",
+    "x": 52,
+    "y": 46,
+    "spreadX": 28,
+    "spreadY": 22,
+    "width": 420,
+    "tilt": 4,
+    "seconds": 12,
+    "limit": 4
+  },
+  "cardStyle": {
+    "background": "#faf6f0",
+    "opacity": 98,
+    "nameColor": "#365575",
+    "messageColor": "#2a2018",
+    "borderColor": "#d0c0b0",
+    "borderWidth": 1,
+    "borderOpacity": 70,
+    "radius": 6,
+    "paddingX": 1.4,
+    "paddingY": 0.7,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/grok-stationery-paper.webp",
+    "imageFit": "cover",
+    "imageOpacity": 65,
+    "insetTop": 8,
+    "insetBottom": 6,
+    "insetLeft": 6,
+    "insetRight": 6
+  },
+  "messageTyping": true
+}

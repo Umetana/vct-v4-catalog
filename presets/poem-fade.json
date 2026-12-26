@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "layout": "motion",
+  "fontSize": 26,
+  "font": {
+    "kind": "serif"
+  },
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": false
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "motion": {
+    "writing": "vertical",
+    "verticalOrientation": "mixed",
+    "verticalHeight": 280,
+    "verticalLayout": "body",
+    "verticalWidth": "auto",
+    "fall": "rise",
+    "x": 48,
+    "spreadX": 25,
+    "riseY": 82,
+    "riseSpreadY": 6,
+    "riseSpeed": 80,
+    "typingDirection": "reading",
+    "typingOverflow": "full",
+    "fullLineExit": "fade",
+    "fullLineFadeAfter": 4
+  },
+  "cardStyle": {
+    "background": "#f0f4f8",
+    "opacity": 92,
+    "nameColor": "#4a5a6a",
+    "messageColor": "#2a3540",
+    "borderColor": "#b0c0d0",
+    "borderWidth": 1,
+    "borderOpacity": 50,
+    "radius": 8
+  },
+  "messageTyping": true
+}

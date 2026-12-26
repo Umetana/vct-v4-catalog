@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "layout": "vertical-stack",
+  "fontSize": 24,
+  "areaStyle": {
+    "background": "#efe4cd",
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/gemini-compass-log.webp",
+    "imageRotation": "90",
+    "opacity": 96,
+    "imageFit": "cover",
+    "imageOpacity": 70,
+    "paddingX": 34,
+    "paddingY": 50,
+    "borderColor": "#9c7948",
+    "borderWidth": 2,
+    "radius": 12
+  },
+  "cardStyle": {
+    "background": "#fff4db",
+    "borderColor": "#8d6d43",
+    "borderWidth": 1,
+    "nameColor": "#73502c",
+    "messageColor": "#342719",
+    "radius": 4,
+    "opacity": 92
+  },
+  "components": [
+    {
+      "enabled": true,
+      "id": "avatar"
+    },
+    {
+      "enabled": true,
+      "id": "name"
+    },
+    {
+      "enabled": true,
+      "id": "message"
+    }
+  ],
+  "placement": {
+    "x": 90,
+    "y": 90,
+    "width": 660,
+    "height": 900,
+    "scale": 1
+  },
+  "stack": {
+    "direction": "up",
+    "limit": 5,
+    "gap": 12
+  }
+}

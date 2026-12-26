@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "layout": "popup",
+  "fontSize": 26,
+  "cardStyle": {
+    "background": "#faf5ea",
+    "borderColor": "#b83b32",
+    "borderWidth": 2,
+    "image": "https://umetana.github.io/vct-v4-catalog/assets/gemini-omikuji-slip.webp",
+    "imageRotation": "0",
+    "insetTop": 14,
+    "insetBottom": 14,
+    "insetLeft": 8,
+    "insetRight": 8,
+    "nameColor": "#8c3528",
+    "messageColor": "#34251d",
+    "radius": 6,
+    "imageFit": "stretch"
+  },
+  "components": [
+    {
+      "enabled": true,
+      "id": "avatar"
+    },
+    {
+      "enabled": true,
+      "id": "name"
+    },
+    {
+      "enabled": true,
+      "id": "message"
+    }
+  ],
+  "popup": {
+    "writing": "vertical",
+    "verticalOrientation": "upright",
+    "verticalHeight": 360,
+    "verticalLayout": "columns",
+    "verticalWidth": "fixed",
+    "position": "anchor",
+    "x": 55,
+    "y": 48,
+    "spreadX": 26,
+    "spreadY": 22,
+    "width": 360,
+    "scale": 100,
+    "tilt": 2,
+    "seconds": 9,
+    "limit": 5
+  },
+  "placement": {
+    "x": 60,
+    "y": 50,
+    "width": 1800,
+    "height": 980,
+    "scale": 1
+  }
+}
