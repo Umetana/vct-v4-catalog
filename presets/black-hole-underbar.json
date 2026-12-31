@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "layout": "underbar",
+  "fontSize": 21,
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": false
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "underbar": {
+    "direction": "rtl",
+    "lanes": 2,
+    "laneGap": 18,
+    "bottom": 80,
+    "speed": 235,
+    "gap": 105,
+    "width": 480,
+    "vacuum": true,
+    "vacuumProgress": 66,
+    "vacuumX": 19,
+    "vacuumY": 72,
+    "vacuumImage": "https://umetana.github.io/vct-v4-catalog/assets/black-hole-marker.png",
+    "vacuumImageSize": 240
+  },
+  "messageDisplay": {
+    "mode": "ellipsis"
+  },
+  "cardStyle": {
+    "background": "#100e24",
+    "opacity": 90,
+    "borderColor": "#795cbe",
+    "borderWidth": 1,
+    "radius": 12,
+    "nameColor": "#cfb7ff",
+    "messageColor": "#f3efff",
+    "textGlow": 3,
+    "textGlowSource": "custom",
+    "textGlowColor": "#9871f0",
+    "textGlowMotion": "neon"
+  },
+  "categoryColors": false
+}

@@ -2307,6 +2307,57 @@
           "role": "editing"
         }
       ]
+    },
+    {
+      "id": "black-hole-underbar",
+      "layout": "underbar",
+      "name": "ブラックホールUnderbar",
+      "description": "紫に発光するカードが2レーンを横切り、左下のブラックホールへ縮みながら吸い込まれます。",
+      "minVersion": "4.4.0",
+      "path": "presets/black-hole-underbar.json",
+      "thumbnail": "thumbnails/black-hole-underbar.webp",
+      "assets": [
+        {
+          "name": "ブラックホールの収束点画像",
+          "path": "assets/black-hole-marker.png"
+        }
+      ],
+      "themes": [
+        "game",
+        "fantasy"
+      ],
+      "aiAssets": true,
+      "credits": [
+        {
+          "name": "Codex",
+          "role": "preset-design"
+        },
+        {
+          "name": "Codex",
+          "role": "image-generation",
+          "asset": "assets/black-hole-marker.png",
+          "attribution": "作例用のPNGをコードで描画"
+        }
+      ]
+    },
+    {
+      "id": "ghost-story",
+      "layout": "motion",
+      "name": "怪談のささやき",
+      "description": "淡く光る明朝の縦書きが、少し間を置いて一文字ずつ浮かび、静かに消えます。",
+      "minVersion": "4.4.0",
+      "path": "presets/ghost-story.json",
+      "thumbnail": "thumbnails/ghost-story.webp",
+      "themes": [
+        "japanese",
+        "fantasy"
+      ],
+      "credits": [
+        {
+          "name": "Codex",
+          "role": "preset-design"
+        }
+      ]
     }
   ]
 }
