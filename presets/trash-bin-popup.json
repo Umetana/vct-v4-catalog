@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "layout": "popup",
+  "fontSize": 23,
+  "components": [
+    {
+      "id": "avatar",
+      "enabled": false
+    },
+    {
+      "id": "name",
+      "enabled": true
+    },
+    {
+      "id": "message",
+      "enabled": true
+    }
+  ],
+  "placement": {
+    "x": 840,
+    "y": 200,
+    "width": 720,
+    "height": 510,
+    "scale": 1
+  },
+  "popup": {
+    "position": "vacuum",
+    "width": 360,
+    "seconds": 3,
+    "limit": 8,
+    "tilt": 5,
+    "vacuumX": 92,
+    "vacuumY": 87,
+    "vacuumImage": "https://umetana.github.io/vct-v4-catalog/assets/trash-bin-marker.png",
+    "vacuumImageSize": 210
+  },
+  "messageDisplay": {
+    "mode": "wrap"
+  },
+  "cardStyle": {
+    "background": "#fff4d6",
+    "opacity": 98,
+    "borderColor": "#bfc4a1",
+    "borderWidth": 2,
+    "radius": 9,
+    "nameColor": "#5e6045",
+    "messageColor": "#282c23"
+  },
+  "categoryColors": false
+}

@@ -2358,6 +2358,38 @@
           "role": "preset-design"
         }
       ]
+    },
+    {
+      "id": "trash-bin-popup",
+      "layout": "popup",
+      "name": "ゴミ箱ポップアップ",
+      "description": "指定範囲に現れた付箋風のコメントが、3秒後に右下のゴミ箱へ縮みながら吸い込まれます。",
+      "minVersion": "4.4.0",
+      "path": "presets/trash-bin-popup.json",
+      "thumbnail": "thumbnails/trash-bin-popup.webp",
+      "assets": [
+        {
+          "name": "ゴミ箱の収束点画像",
+          "path": "assets/trash-bin-marker.png"
+        }
+      ],
+      "themes": [
+        "daily",
+        "digital"
+      ],
+      "aiAssets": true,
+      "credits": [
+        {
+          "name": "Codex",
+          "role": "preset-design"
+        },
+        {
+          "name": "Codex",
+          "role": "image-generation",
+          "asset": "assets/trash-bin-marker.png",
+          "attribution": "作例用のPNGをコードで描画"
+        }
+      ]
     }
   ]
 }
